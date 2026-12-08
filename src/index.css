@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+/* Palette values shared by both themes. */
+:root {
+  --blue-100: #dbeafe;
+  --blue-300: #93c5fd;
+  --blue-400: #60a5fa;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --blue-950: #172554;
+  --gray-900: #171717;
+  --slate-900: #0f172a;
+  --slate-800: #1e293b;
+  --slate-700: #334155;
+  --slate-600: #475569;
+  --gray-500: #64748b;
+  --slate-400: #94a3b8;
+  --slate-300: #cbd5e1;
+  --gray-200: #e2e8f0;
+  --white: #ffffff;
+  --gray-50: #f8fafc;
+  --red-600: #dc2626;
+  --green-100: #dcfce7;
+  --green-300: #86efac;
+  --green-700: #15803d;
+  --green-950: #052e16;
+  --amber-100: #fef3c7;
+  --amber-300: #fcd34d;
+  --amber-800: #92400e;
+  --amber-950: #451a03;
+  --red-100: #fee2e2;
+  --red-300: #fca5a5;
+  --red-700: #b91c1c;
+  --red-950: #450a0a;
+}
+
+/* Theme roles. Status *-light names are retained for compatibility. */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --background: var(--white);
+  --surface: var(--gray-50);
+  --foreground: var(--gray-900);
+  --muted: var(--gray-500);
+  --primary: var(--blue-600);
+  --primary-foreground: var(--white);
+  --primary-hover: var(--blue-700);
+  --secondary-hover: var(--gray-200);
+  --secondary-active: var(--slate-300);
+  --border: var(--gray-200);
+  --input-border: var(--gray-500);
+  --focus-ring: var(--primary);
+  --disabled: var(--gray-200);
+  --disabled-foreground: var(--slate-600);
+  --success: var(--green-700);
+  --success-light: var(--green-100);
+  --warning: var(--amber-800);
+  --warning-light: var(--amber-100);
+  --error: var(--red-700);
+  --error-light: var(--red-100);
+  --info: var(--blue-700);
+  --info-light: var(--blue-100);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --background: var(--slate-900);
+  --surface: var(--slate-800);
+  --foreground: var(--gray-50);
+  --muted: var(--slate-400);
+  --primary: var(--blue-400);
+  --primary-foreground: var(--slate-900);
+  --primary-hover: var(--blue-300);
+  --secondary-hover: var(--slate-700);
+  --secondary-active: var(--slate-600);
+  --border: var(--slate-700);
+  --input-border: var(--slate-400);
+  --focus-ring: var(--primary);
+  --disabled: var(--slate-700);
+  --disabled-foreground: var(--slate-300);
+  --success: var(--green-300);
+  --success-light: var(--green-950);
+  --warning: var(--amber-300);
+  --warning-light: var(--amber-950);
+  --error: var(--red-300);
+  --error-light: var(--red-950);
+  --info: var(--blue-300);
+  --info-light: var(--blue-950);
+}
+
+/* Resolve theme roles where a utility is used, including inside themed previews. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-secondary-active: var(--secondary-active);
+  --color-border: var(--border);
+  --color-input-border: var(--input-border);
+  --color-focus-ring: var(--focus-ring);
+  --color-modal-backdrop: var(--slate-900);
+  --color-disabled: var(--disabled);
+  --color-disabled-foreground: var(--disabled-foreground);
+  --color-success: var(--success);
+  --color-success-light: var(--success-light);
+  --color-warning: var(--warning);
+  --color-warning-light: var(--warning-light);
+  --color-error: var(--error);
+  --color-error-light: var(--error-light);
+  --color-info: var(--info);
+  --color-info-light: var(--info-light);
+
+  --text-heading-1: var(--text-4xl);
+  --text-heading-1--line-height: var(--leading-tight);
+  --text-heading-1--font-weight: var(--font-weight-bold);
+  --text-heading-2: var(--text-2xl);
+  --text-heading-2--line-height: var(--leading-tight);
+  --text-heading-2--font-weight: var(--font-weight-semibold);
+  --text-body: var(--text-base);
+  --text-body--line-height: var(--leading-normal);
+  --text-caption: var(--text-sm);
+  --text-caption--line-height: var(--leading-normal);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-body text-foreground;
+  }
+}
