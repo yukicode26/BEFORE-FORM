@@ -1,4 +1,4 @@
-> **Current checkout: Project 09 MVP local release commit authorized; push/deploy not authorized.** Stage 7 functionality approved; design/UX provisional. **Stage 8 real-world validation pending**, with workflow and V2 backlog prepared. Release verification passed; credential/content audit complete, Git author-email metadata still requires review before any push. [Release review](release/README.md).
+> **Current checkout: Stage 8 Remix/Handoff validation and v6 Markdown/JSON exports human-approved.** Scoped local fix commit authorized; no push/deployment/paid request. Remaining UX work is proposed V2 scope. [Review](validation/FINAL-REVIEW.md).
 
 ## Project 09 — current approval gates
 
@@ -17,15 +17,18 @@
 - Stage 6: human-approved in the Stage 7 instruction on 20 December 2026; Markdown and JSON exports reviewed and consistent.
 - Stage 7: default Fieldnotes production entry, Mock-only public artifact, preserved development archives, startup recovery, responsive/accessibility/security verification and safe deployment documentation complete. Functionality now approved; visual/UX acceptance remains provisional under Stage 8. [Report](production/README.md).
 - Stage 7: functionally approved in the Stage 8 instruction on 20 December 2026. Design/UX only provisionally accepted; current MVP remains unchanged pending real-use evidence.
-- Stage 8: Project 10 validation preparation and agent walkthrough complete; human planning session, creative-quality evaluation and final verdict pending. [Workflow, review and proposed V2 backlog](validation/README.md).
-- Next: human Project 10 input/session and backlog review. One local MVP commit is authorized by the release instruction. No redesign/V2 implementation, additional paid request, Live enablement, limit increase, push or deployment is authorized.
+- Stage 8: UNWRITTEN Remix/Handoff workflow and both v6 exports human-approved on22 December2026; original preparation remains historical. Broader visual acceptance and further research are separate. [Workflow, review and proposed V2 backlog](validation/README.md).
+- Stage 8 update: explicitly authorized third lifetime Haiku request succeeded using actual UNWRITTEN v2. Three proposals persisted in usual Chrome; working choices unchanged; Live disabled/Mock restored. Human creative evaluation remains pending. [Result](validation/UNWRITTEN-LIVE-PREPARATION.md).
+- Stage 8 follow-up: saved Live proposals connected to Remix and element-level export provenance; isolated apply/approve/reload/restore and314 tests verified. [Fix](validation/REMIX-SOURCES.md).
+- Stage 8 approval: Remix/Handoff validation and both actual v6 exports reviewed successfully. Authorize one local `fix: integrate saved AI directions into Remix` commit with privacy/security review.
+- Next: wait for push approval after the scoped local commit; V2 prioritization remains a review topic. No further paid request, Live enablement, budget/limit increase, redesign/V2 work, push or deployment is authorized.
 
 
 # Development roadmap
 
 ## Current checkout — Project 09: BEFORE FORM
 
-Stage 2, including final typography, was approved by the human creative director on 17 December 2026 and is frozen. Stage 3 — Application Foundation is human-approved: independent project management, versioned local persistence, validated JSON backups, migration/recovery and mock usage preparation. See the [Stage 3 report](application/README.md). All previous prototypes and shared components are preserved. Stages 4A–4C are human-approved; Stage 4D is human-approved and Stage 5 Mock is human-approved; Stage 5B is human-approved. Stage 6 is human-approved including export consistency. Stage 7 is functionally approved with provisional visual/UX acceptance. Stage 8 prepares real-world use for Project 10; human validation remains pending. Treat BEFORE FORM as an MVP and keep its design unchanged. Additional live requests, V2 implementation, commits, pushes and deployment require explicit approval. The starter roadmap below is inherited historical context.
+Stage 2, including final typography, was approved by the human creative director on 17 December 2026 and is frozen. Stage 3 — Application Foundation is human-approved: independent project management, versioned local persistence, validated JSON backups, migration/recovery and mock usage preparation. See the [Stage 3 report](application/README.md). All previous prototypes and shared components are preserved. Stages 4A–4C are human-approved; Stage 4D is human-approved and Stage 5 Mock is human-approved; Stage 5B is human-approved. Stage 6 is human-approved including export consistency. Stage 7 is functionally approved with provisional visual/UX acceptance. Stage 8 Remix/Handoff and both v6 exports are human-approved; broader UX research and final visual acceptance remain separate. Treat BEFORE FORM as an MVP and keep its design unchanged. Additional live requests, V2 implementation, commits, pushes and deployment require explicit approval. The starter roadmap below is inherited historical context.
 
 
 This roadmap tracks the order of work. See [PROGRESS.md](PROGRESS.md) for the current handoff and latest verified results.

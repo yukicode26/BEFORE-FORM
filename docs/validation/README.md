@@ -1,51 +1,41 @@
 # Stage 8 — Real-world validation
 
-**BEFORE FORM is an MVP.** Stage 7 is functionally approved. Visual design and UX are provisionally accepted, with dissatisfaction still open. This is not final visual acceptance. No redesign or V2 implementation is authorized.
+**Remix and Handoff validation is human-approved.** On 22 December 2026, the creative director confirmed that both UNWRITTEN **v6 Markdown and JSON exports** were reviewed successfully and approved the saved-direction Remix fix for a local commit. This is human-reported validation, distinct from the isolated automated checks. No participant timings, ratings or broader final visual acceptance are inferred.
 
-This pack prepares real use of BEFORE FORM to plan **Project 10 — Experimental Website**. Preparation and an agent-operated walkthrough are complete; human task sessions and Project 10 creative approval are **not** complete. Do not treat automated QA as usability evidence from a person.
+BEFORE FORM remains an MVP. Stage 7 functionality is approved; the overall design and UX remain provisionally accepted with improvement opportunities. V2 implementation, another paid request, push and deployment require separate approval.
 
-## Start here
+## Validated workflow
 
-[Open the Project 10 notebook](http://127.0.0.1:5174/?concept=fieldnotes-app&view=projects) in the usual Chrome profile. Or open [Projects](http://127.0.0.1:5174/?concept=fieldnotes-app&view=projects) and choose **Project 10 — Experimental Website**.
+The actual saved brief produced three Live Haiku 5.5 proposals: Fracture Press, Liquid Drafts and Keystroke Archive. A real-use defect exposed that Remix still read the original sample library. The scoped fix connects saved sets to Remix without changing originals or automatically applying a proposal, and records per-element generation provenance in history and exports.
 
-One independent notebook was added through the normal UI at the existing 5174 origin. It is v1, with no brief/answers entered, no proposals generated, no locks or approvals and no handoff. Starting plant-shop values are unapproved application defaults, **not Project 10 decisions**. The previous nine notebooks were not edited, renamed, deleted or reset. Project 10's intended subject, audience, experiment and success criteria await the creative director's input.
+The verified workflow combines four Fracture Press elements with Liquid Drafts motion, explicitly applies and approves a new version, exports consistent Markdown/JSON, survives reload and retains restorable history. The human reviewed the actual v6 exports. Automated acceptance/restoration checks used independent synthetic and saved-response replay contexts; they did not overwrite the user's project or substitute for human approval.
 
-The production-preview port 4174 is a different library. It was used only in isolated test contexts; do not expect the usual browser's projects there. No new notebooks were imported into that usual 4174 profile.
+Use [Projects](http://127.0.0.1:5174/?concept=fieldnotes-app&view=projects) in the usual Chrome profile → **unwritten → 04 Remix**. Keep the same origin; another hostname, port or profile has separate browser storage. [Detailed steps and fix verification](REMIX-SOURCES.md).
 
 ## Validation pack
 
 | File | Use |
 | --- | --- |
-| [Project 10 intake](PROJECT-10.md) | Known facts, open decisions and prompts for the real brief |
-| [Session workflow](WORKFLOW.md) | Observable tasks, success criteria, safeguards and stop rules |
-| [Session record](SESSION-RECORD.md) | Copy for each real session; record actions, help, time and evidence without inventing results |
-| [Findings](FINDINGS.md) | Reproduced behavior, documented gaps and hypotheses kept separate |
-| [Proposed V2 backlog](V2-BACKLOG.md) | Priorities, evidence, dependencies and acceptance criteria; no implementation approval implied |
-| [Preparation review](FINAL-REVIEW.md) | Current decision, verification and outstanding human gates |
+| [Current review](FINAL-REVIEW.md) | Human approval, verified outcome and remaining gates |
+| [Findings](FINDINGS.md) | Real-use bug, resolved gaps, reproduced friction and hypotheses |
+| [V2 backlog](V2-BACKLOG.md) | Remaining priorities and acceptance criteria; not implementation approval |
+| [Remix fix](REMIX-SOURCES.md) | Root cause, implementation, tests, limitations and operating steps |
+| [Bounded Live test](UNWRITTEN-LIVE-PREPARATION.md) | Earlier preparation and completed authorized test; raw data stays private |
+| [Project 10 intake](PROJECT-10.md) | Current update above the original historical planning template |
+| [Session workflow](WORKFLOW.md) / [session record](SESSION-RECORD.md) | Protocol for additional studies; no invented participant metrics |
 
-## Important validation boundary
+## Verification and boundaries
 
-Mock mode returns fixed AFTER HOURS examples and deterministic refinement. It does **not** interpret the Project 10 brief, natural-language feedback or selected model as a real Claude request. This is useful for workflow and safety validation, but cannot establish whether the AI generates relevant, distinct directions for the Experimental Website.
+The verified fix passed **314 tests in 50 files**, coverage, ESLint, TypeScript, production build, public Mock-only artifact gate, Storybook build and final lint. Three browser workflows passed; 30 responsive checks cover five widths. Chromium/WebKit axe checks passed; Firefox axe crashes remain unresolved. Saved real-response replay adds ten Chromium responsive/axe checks. [Full evidence and limitations](REMIX-SOURCES.md#fresh-verification).
 
-Do not approve plant-shop values just to enable handoff. If no proposal suits Project 10, record the blockage and stop that task. A planning discussion outside the app may record human ideas, but must be labelled outside-app assistance, not an in-app success. Do not modify JSON or replace the fixture library to make the study look successful.
+The historical preparation evidence below `evidence/` is an **agent-operated** walkthrough with provisional test assumptions, not the actual UNWRITTEN project or a human study. Its old blank-project snapshots are not current notebook state. Do not import that test backup into the user's library. The previous v4 observation in the fix report describes the pre-approval check; current v6 acceptance is the human's subsequent report.
 
-A future paid test needs separate explicit approval. Existing authorization is exhausted at 2/2 requests, USD 0.10 unchanged. Keep Live disabled and Mock selected. Do not raise limits, request a key, retry a paid operation, commit, push or deploy.
-
-## Fresh verification in this stage
-
-- One isolated Chromium expert walkthrough with provisional, clearly labelled Project 10 test inputs: eight observations, eight desktop/mobile screenshots and axe scans at 1440/375px; no violations or document overflow in those states.
-- Brief draft reload, separate proposals, unchanged working direction, approval/export blocking, full notebook JSON restoration and independent identity verified. No human participant results or task timing claimed.
-- All application/shared/backend/public/config/package/CI files compared against the Stage 8 start hashes; unchanged. Ledger unchanged; local status checked without a provider request. Fresh lint, whitespace and secret-free production artifact gate passed.
-- Stage 7's 307 tests, coverage, both builds and 255 three-engine/five-width scans are the **previous verified baseline**, not fresh Stage 8 executions. No source changes justified another full build/test sweep. Remote CI and manual screen-reader checks remain unexecuted.
-
-Evidence: [walkthrough](evidence/walkthrough.json), [preservation](evidence/preservation.json), [artifact check](evidence/artifact-check.json). [Desktop sample mismatch](evidence/new-project-studio-1440.png), [mobile Mock output](evidence/project10-mock-results-375.png), [blocked first save](evidence/brief-save-blocked-1440.png).
-
-The evidence backup is named `walkthrough-project-backup.json` and contains **test-only assumptions**, not approved Project 10 requirements. Do not import it over or instead of the real notebook.
+Mock remains a complete deterministic demo: it does not interpret a new brief or creative feedback. The bounded Live request succeeded, but no further request is authorized. Live is disabled, public production is Mock-only, lifetime request cap is exhausted at **3/3**, and the USD0.10 application budget is unchanged. No storage reset, additional paid call or deployment occurred during validation documentation/commit preparation.
 
 ## Simple English summary
 
-Stage 8 is ready for real use. A separate Project 10 notebook and a test plan are prepared. The current app is unchanged. Mock can test the workflow, but cannot prove creative quality. Human decisions and feedback are still needed before a final validation verdict or V2 work.
+The creative director approved Remix and Handoff after reviewing both v6 exports. Saved proposals now work in Remix with correct source records. The remaining UX findings and V2 backlog stay open. No redesign, extra paid request, push or deployment is approved.
 
 ## 日本語の要約
 
-Stage 8の準備はできたで。Project 10の独立したノートと検証手順を用意しました。アプリは変更していません。Mockでは操作を確かめられますが、案の質やProject 10への適合は判断できません。実際に使った感想と人の判断を集めてから、最終評価とV2の範囲を決めます。
+RemixとHandoffは人による検証で承認され、v6のMarkdownとJSONも確認済みだで。保存済み案からの組み合わせと来歴の書き出しを直しました。残るUX改善はV2候補として記録し、実装・追加の有料通信・プッシュ・デプロイは別の承認を待ちます。

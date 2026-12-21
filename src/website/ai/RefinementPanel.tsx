@@ -3,6 +3,7 @@ import { Button, Checkbox, Dialog, Select, Textarea } from '../../components';
 import { hasDraftEdits, type SavedProject } from '../application/model';
 import type { ProjectStore } from '../application/store';
 import { elements, labels, previewRemix, valueText, type Element } from '../fieldnotes-refined/domain';
+import { remixSources } from '../application/remixSources';
 import { mockRefinementService, refinementValues, type RefinementRecord } from './refinement';
 import { parseRefinementRequest } from './refinementProtocol';
 import { liveRefinementService } from './refinementService';
@@ -41,7 +42,7 @@ export function RefinementPanel({ project, store, mode, model, status, maximum, 
   const ready=complete && !!feedback.trim() && selected.length>0 && !busy && !generationBusy && !(mode==='live'&&blocked);
   async function generate() {
     if(running.current||!ready)return;
-    const decisions=purpose==='remix'?previewRemix(project.session,project.editor.selections,project.directions):current.decisions;
+    const decisions=purpose==='remix'?previewRemix(project.session,project.editor.selections,remixSources(project)):current.decisions;
     let request;
     try { request=parseRefinementRequest({operation:'refine-direction',requestId:crypto.randomUUID(),model,brief:current.project,context:refinementValues(decisions),locks:current.locks,requested:selected,feedback,constraints:current.note,outputLanguage:language,purpose}); } catch(e) {setNotice(e instanceof Error?e.message:'Invalid creative context.');return;}
     const pending:RefinementRecord={id:request.requestId,projectId:project.id,baseRevision:project.session.history.length,baseline:structuredClone(current.decisions),request,startedAt:new Date().toISOString(),finishedAt:null,mode,status:'generating',result:null,usage:null,message:'',disposition:'pending',accepted:[],appliedRevision:null};

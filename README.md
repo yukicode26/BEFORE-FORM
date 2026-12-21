@@ -1,6 +1,6 @@
 # BEFORE FORM
 
-**Current status:** Project 09 MVP, preparing its authorized local Git commit. Stage 7 functionality approved; visual design and UX provisionally accepted. **Stage 8 real-world validation is pending.** [Stage 8 Project 10 validation workflow and proposed V2 backlog](docs/validation/README.md) are prepared; real human validation is pending.
+**Current status:** Project 09 MVP. Stage 8 UNWRITTEN Remix and Handoff validation is human-approved; both v6 Markdown and JSON exports were reviewed successfully. Saved AI directions now feed Remix with per-element provenance. [Validation findings and remaining V2 backlog](docs/validation/README.md). Overall visual/UX acceptance remains provisional; no redesign or V2 implementation is authorized.
 
 [MVP release review, verification and privacy caveats](docs/release/README.md) · [Remaining UX issues](docs/validation/FINDINGS.md) · [Proposed V2 backlog](docs/validation/V2-BACKLOG.md). No push or deployment is authorized.
 

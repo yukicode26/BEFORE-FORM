@@ -6,6 +6,7 @@ import { createHandoff } from '../fieldnotes-refined/handoff';
 import { draftFor, type EditorDraft, type SavedProject, type Library, type LibraryV1, type UsageEvent } from './model';
 import { sources } from '../fieldnotes-refined/domain';
 import { questions } from '../before-form/data';
+import { remixSources } from './remixSources';
 
 export const MAX_BACKUP_BYTES = 5 * 1024 * 1024;
 const fail = (message = 'The saved data does not match the expected project schema.'): never => { throw new Error(message); };
@@ -68,6 +69,18 @@ export function parseSavedProject(v: unknown): SavedProject {
   // Stage 2 uses these fixed prompts; reject mismatched wording rather than silently relabelling answers.
   if (discoveryQuestions.some((q, i) => q.prompt !== questions[i].label)) fail('These discovery prompts are not supported by this application version.');
   const generationData = o.generationData === undefined ? undefined : validateGenerationData(o.generationData, session.history.length);
+  const attributed = new Set<string>();
+  for (const application of generationData?.applications ?? []) {
+    if (!application.elements) continue; // Preserve legacy whole-proposal application records.
+    const revision = session.history[application.revisionId - 1], before = session.history[application.revisionId - 2]?.snapshot;
+    const source = generationData!.records.find(r => r.id === application.generationId)!.directions.find(d => d.id === application.directionId)!;
+    for (const key of application.elements) {
+      const identity = `${application.revisionId}:${key}`;
+      if (!before || revision.kind !== 'remix' || before.locks[key] || same(before.decisions[key], revision.snapshot.decisions[key])
+        || !same(source.decisions[key], revision.snapshot.decisions[key]) || attributed.has(identity)) fail('Remix provenance does not match its saved decision.');
+      attributed.add(identity);
+    }
+  }
   const refinementData = o.refinementData === undefined ? undefined : validateRefinementData(o.refinementData, session);
   const handoffs = list(o.handoffs, 2000).map(v => {
     const h = obj(v), revisionId = num(h.revisionId);
@@ -90,7 +103,7 @@ export function parseSavedProject(v: unknown): SavedProject {
     return { id: str(u.id, 120), provider: 'mock', outcome: u.outcome as UsageEvent['outcome'], startedAt: date(u.startedAt), finishedAt: date(u.finishedAt), inputTokens: null, outputTokens: null, cost: null };
   });
   if (new Set(handoffs.map(h => h.id)).size !== handoffs.length || new Set(usage.map(u => u.id)).size !== usage.length) fail('Duplicate document or usage identities.');
-  return { ...(refinementData === undefined ? {} : { refinementData }), ...(generationData === undefined ? {} : { generationData }), schemaVersion: 2, id: str(o.id, 120), createdAt: date(o.createdAt), updatedAt: date(o.updatedAt), session, editor: editor(o.editor, directions), directions, discoveryQuestions, handoffs, usage };
+  return { ...(refinementData === undefined ? {} : { refinementData }), ...(generationData === undefined ? {} : { generationData }), schemaVersion: 2, id: str(o.id, 120), createdAt: date(o.createdAt), updatedAt: date(o.updatedAt), session, editor: editor(o.editor, remixSources({ directions, generationData })), directions, discoveryQuestions, handoffs, usage };
 }
 export function parseJSON(raw: string): unknown {
   if (new TextEncoder().encode(raw).length > MAX_BACKUP_BYTES) fail('This backup is larger than the supported 5 MB limit.');

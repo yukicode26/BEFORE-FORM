@@ -1,3 +1,5 @@
+> **Post-MVP update, 22 December 2026:** the original MVP was already committed and pushed under separate approvals, with reachable author/committer metadata verified as GitHub user/service noreply. Stage8 Remix/Handoff and both v6 exports are now human-approved. A scoped local Remix fix commit is authorized; await fresh push approval. [Current validation review](../validation/FINAL-REVIEW.md). The original release snapshot below is historical, including its earlier Stage8/metadata gates.
+
 # Project 09 — BEFORE FORM MVP release review
 
 Status: local MVP commit authorized and final verification complete. No push, GitHub release/tag or deployment is authorized.

@@ -3,6 +3,7 @@ import type { DeveloperHandoffDocument, HandoffBundle } from '../handoff/bundle'
 import { applyRefinement, validateRefinementData, type RefinementRecord } from '../ai/refinement';
 import { applyProposal, validateGenerationData, type GenerationRecord, type GenerationData } from '../ai/generation';
 import { draftFor, hasDraftEdits } from './model';
+import { savedRemixSources } from './remixSources';
 import { toSources } from '../ai/service';
 import { elements } from '../fieldnotes-refined/domain';
 import type { Source, Session } from '../fieldnotes-refined/domain';
@@ -131,7 +132,20 @@ export class ProjectStore {
       // A delayed view must never replace newer or divergent creative history.
       const existingHistory = p.session.history;
       if (session.history.length < existingHistory.length || (existingHistory.length > 1 && JSON.stringify(canonical(session.history.slice(0, existingHistory.length))) !== JSON.stringify(canonical(existingHistory)))) return p;
-      return JSON.stringify(p.session) === JSON.stringify(session) && JSON.stringify(p.editor) === JSON.stringify(editor) ? p : { ...p, session: structuredClone(session), editor: structuredClone(editor) };
+      if (JSON.stringify(p.session) === JSON.stringify(session) && JSON.stringify(p.editor) === JSON.stringify(editor)) return p;
+      const applications = [...(p.generationData?.applications ?? [])];
+      // The exact source/value match, rather than its display name, establishes origin.
+      for (const revision of session.history.slice(existingHistory.length)) {
+        if (revision.kind !== 'remix') continue;
+        const before = session.history[revision.id - 2]?.snapshot;
+        for (const entry of savedRemixSources(p)) {
+          const selected = elements.filter(k => editor.selections[k] === entry.source.id && before && !before.locks[k]
+            && JSON.stringify(canonical(before.decisions[k])) !== JSON.stringify(canonical(revision.snapshot.decisions[k]))
+            && JSON.stringify(canonical(entry.source.decisions[k])) === JSON.stringify(canonical(revision.snapshot.decisions[k])));
+          if (selected.length) applications.push({ generationId: entry.generationId, directionId: entry.directionId, revisionId: revision.id, at: revision.at, elements: selected });
+        }
+      }
+      return { ...p, session: structuredClone(session), editor: structuredClone(editor), ...(p.generationData ? { generationData: { ...p.generationData, applications } } : {}) };
     });
   }
   recordDeveloperHandoff(id:string,expected:HandoffBundle):DeveloperHandoffDocument {

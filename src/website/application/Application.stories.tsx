@@ -4,10 +4,12 @@ import { expect, userEvent, within, waitFor } from 'storybook/test';
 import { Application } from './Application';
 import { MemoryStorageAdapter } from './storage';
 import { ProjectStore } from './store';
+import { remixFixture } from './remix.fixtures';
+import { encodeLibrary } from './schema';
 
 const meta = {
   title: 'BEFORE FORM/Application Foundation', component: Application, tags: ['autodocs'],
-  parameters: { layout: 'fullscreen', a11y: { test: 'error' }, docs: { description: { component: 'Stage 3 project management using the approved Fieldnotes workspace. Stories use isolated in-memory storage; the application route uses localStorage. Projects autosave drafts, history, locks, approvals, handoffs and mock usage. JSON import always creates a new identity. Delete and recovery operations require confirmation. Corrupt/incompatible data is preserved until explicit recovery.' } } },
+  parameters: { layout: 'fullscreen', a11y: { test: 'error' }, docs: { description: { component: 'Stage 3 project management using the approved Fieldnotes workspace. Stories use isolated in-memory storage; the application route uses localStorage. Projects autosave drafts, history, locks, approvals, handoffs and mock usage. JSON import always creates a new identity. Delete and recovery operations require confirmation. Corrupt/incompatible data is preserved until explicit recovery. Stage 8 Remix selectors also expose all successful saved proposal sets with collision-free references. Manual Remix records the exact generation and direction for each borrowed element; approved handoff exports retain that provenance. Original proposal sets and legacy selections remain read-only and available. No AI request is required.' } } },
   render: function Render() { const [store] = useState(() => new ProjectStore(new MemoryStorageAdapter())); return <Application store={store} />; },
 } satisfies Meta<typeof Application>;
 export default meta;
@@ -98,3 +100,41 @@ export const ProjectsCompareNavigation:Story={play:async({canvasElement})=>{
  await expect(c.getByRole('heading',{name:'Generated directions'})).toHaveFocus();await expect(c.getByRole('link',{name:/BEFORE FORM Fieldnotes/})).toHaveAttribute('href','/?concept=fieldnotes-app&view=projects');
  await userEvent.click(c.getByRole('button',{name:'Inspect Night Shift Market'}));await expect(c.getByRole('region',{name:'Current and selected proposal comparison'})).toBeVisible();
 }};
+export const SavedProposalRemix: Story = {
+  parameters: { docs: { description: { story: 'Synthetic UNWRITTEN regression fixture (not the user’s actual brief or live response). Four Fracture Press elements plus Liquid Drafts motion can be mixed manually, approved and exported with per-element Live-generation provenance. No provider request.' } } },
+  render: function Render() {
+    const [store] = useState(() => {
+      const adapter = new MemoryStorageAdapter(), project = remixFixture();
+      adapter.raw = encodeLibrary({ schemaVersion: 2, activeProjectId: project.id, projects: [project] });
+      return new ProjectStore(adapter);
+    });
+    return <Application store={store} />;
+  },
+  play: async ({ canvasElement }) => {
+    const c = within(canvasElement);
+    await userEvent.click(await c.findByRole('button', { name: '04 Remix' }));
+    await expect(c.getByLabelText('Left direction')).toHaveValue('saved:0:0');
+    await expect(c.getByLabelText('Right direction')).toHaveValue('saved:0:1');
+    await userEvent.selectOptions(c.getByLabelText('Left direction'), 'saved:0:0');
+    await userEvent.selectOptions(c.getByLabelText('Right direction'), 'saved:0:1');
+    for (const name of ['colour palette', 'typography', 'art direction', 'layout']) await userEvent.click(c.getByRole('button', { name: `Borrow ${name} from Fracture Press` }));
+    await userEvent.click(c.getByRole('button', { name: 'Borrow motion from Liquid Drafts' }));
+    await userEvent.click(c.getByRole('button', { name: 'Apply remix as new draft' }));
+    await expect(c.getByText('Remix saved as a new draft. Your original directions are unchanged.')).toBeVisible();
+    await userEvent.click(c.getByRole('button', { name: 'Review working draft →' }));
+    await expect(c.getAllByText('From Fracture Press')).toHaveLength(4);
+    await expect(c.getByText('From Liquid Drafts')).toBeVisible();
+    await userEvent.click(c.getByRole('button', { name: 'Approve current draft' }));
+    await userEvent.click(c.getByRole('button', { name: '06 Handoff' }));
+    await waitFor(() => expect(c.getByRole('button', { name: 'Download JSON' })).toBeEnabled());
+    await expect(c.getByLabelText('Structured developer handoff')).toHaveTextContent('Generation request: "synthetic-unwritten-generation"');
+    await userEvent.selectOptions(c.getByLabelText('Preview section'), 'json');
+    const contract = JSON.parse(c.getByLabelText('Structured developer handoff').textContent!);
+    await expect(contract.decisions.map((d: { source: string }) => d.source)).toEqual(['Fracture Press', 'Fracture Press', 'Fracture Press', 'Fracture Press', 'Liquid Drafts']);
+    await expect(contract.decisions.every((d: { provenance: { mode: string } }) => d.provenance.mode === 'live')).toBe(true);
+    await userEvent.click(c.getByRole('button', { name: 'Projects' }));
+    await userEvent.click(c.getByRole('button', { name: 'UNWRITTEN' }));
+    await userEvent.click(c.getByRole('button', { name: '04 Remix' }));
+    await expect(c.getByRole('combobox', { name: /^Motion$/ })).toHaveValue('saved:0:1');
+  },
+};

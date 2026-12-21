@@ -1,9 +1,9 @@
-import { elements, parseProposal, remix, type Project, type Session, type Source } from '../fieldnotes-refined/domain';
+import { elements, parseProposal, remix, type Element, type Project, type Session, type Source } from '../fieldnotes-refined/domain';
 import { isModelId, type ModelId } from './models';
 import { object, type Usage } from './protocol';
 export type GenerationStatus = 'generating' | 'success' | 'failed' | 'cancelled' | 'budget-exceeded' | 'api-unavailable' | 'interrupted';
 export type GenerationRecord = { id: string; projectId: string; projectName: string; brief: Project; model: ModelId; mode: 'mock' | 'live'; startedAt: string; finishedAt: string | null; status: GenerationStatus; directions: Source[]; usage: Usage | null; message: string };
-export type ProposalApplication = { generationId: string; directionId: string; revisionId: number; at: string };
+export type ProposalApplication = { generationId: string; directionId: string; revisionId: number; at: string; elements?: Element[] };
 export type GenerationData = { schemaVersion: 1; originalDirections: Source[]; records: GenerationRecord[]; applications: ProposalApplication[] };
 const bad = (): never => { throw new Error('The saved generation history is invalid or uses an unsupported version. Original data is preserved.'); };
 function text(v: unknown, max = 8000, empty = false): string { if (typeof v !== 'string' || v.length > max || (!empty && !v.trim())) return bad(); return v; }
@@ -32,7 +32,7 @@ export function validateGenerationData(value: unknown, historyLength: number): G
     return { id: text(r.id, 120), projectId: text(r.projectId, 120), projectName: text(r.projectName, 120), brief, model: r.model, mode: r.mode as GenerationRecord['mode'], startedAt, finishedAt, status: r.status as GenerationStatus, directions, usage, message: text(r.message, 1000, true) };
   });
   if (new Set(records.map(r => r.id)).size !== records.length) return bad();
-  const applications = array(g.applications, 5000).map(raw => { const a = object(raw), generationId = text(a.generationId, 120), directionId = text(a.directionId, 120), revisionId = integer(a.revisionId); const record = records.find(r=>r.id===generationId); if (!record || record.status !== 'success' || !record.directions.some(d=>d.id===directionId) || revisionId < 1 || revisionId > historyLength) return bad(); return { generationId, directionId, revisionId, at: timestamp(a.at) }; });
+  const applications = array(g.applications, 5000).map(raw => { const a = object(raw), generationId = text(a.generationId, 120), directionId = text(a.directionId, 120), revisionId = integer(a.revisionId); const record = records.find(r=>r.id===generationId); if (!record || record.status !== 'success' || !record.directions.some(d=>d.id===directionId) || revisionId < 1 || revisionId > historyLength) return bad(); const selected = a.elements === undefined ? undefined : array(a.elements, elements.length); if (selected && (!selected.length || new Set(selected).size !== selected.length || selected.some(k=>!elements.includes(k as Element)))) return bad(); return { generationId, directionId, revisionId, at: timestamp(a.at), ...(selected ? { elements: selected as Element[] } : {}) }; });
   return { schemaVersion: 1, originalDirections, records, applications };
 }
 export function applyProposal(session: Session, source: Source, sources: Source[]): Session {

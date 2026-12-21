@@ -1,6 +1,14 @@
+> **Human validation approved, 22 December 2026:** Remix/Handoff and both v6 exports reviewed successfully. [Review](FINAL-REVIEW.md) and [remaining V2 scope](V2-BACKLOG.md). The older preparation/state notes below are historical, not the current v6 state.
+
+> **Remix follow-up:** saved Fracture Press, Liquid Drafts and Keystroke Archive now appear in 04 Remix. Four-plus-one mixing, explicit approval, both exports and persistence verified in isolated browsers. Actual human-approved v4 remains unchanged. [How to use and verification](REMIX-SOURCES.md).
+
+> **Live result:** one explicitly approved Haiku 5.5 request completed on 22 December 2026. Fracture Press, Liquid Drafts and Keystroke Archive are saved independently in the actual unwritten notebook. Working v2 remains unchanged; no direction applied. Open the usual Chrome at the existing 127.0.0.1:5174 origin → Projects → unwritten → Compare saved directions. Mock restored, Live disabled, lifetime3/3. [Result and usage](UNWRITTEN-LIVE-PREPARATION.md#approved-execution-result--22-december-2026). Creative review remains pending.
+
 # Project 10 intake — Experimental Website
 
-Status: unapproved planning draft. The creative director has named the project and category only. No visual direction or implementation is approved.
+Update 21 December: the human has now entered the actual **UNWRITTEN** brief and all three discovery answers; saved v2 and reload were verified. Creative decisions remain unapproved. The earlier intake below is a historical blank planning template, not a statement that the current answers are missing. See [Live preparation](UNWRITTEN-LIVE-PREPARATION.md).
+
+Status at initial preparation: unapproved planning draft. The creative director has named the project and category only. No visual direction or implementation is approved.
 
 ## Known from the request
 
