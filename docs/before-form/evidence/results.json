@@ -1,0 +1,491 @@
+[
+  {
+    "browser": "chromium",
+    "concept": "comparison",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "comparison",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "comparison",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "comparison",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "comparison",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "fieldnotes",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "fieldnotes",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "fieldnotes",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "fieldnotes",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "fieldnotes",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "light-table",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "light-table",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "light-table",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "light-table",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "light-table",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "viewfinder",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "viewfinder",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "viewfinder",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "viewfinder",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "viewfinder",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "chromium",
+    "concept": "fieldnotes",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "chromium",
+    "concept": "light-table",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "chromium",
+    "concept": "viewfinder",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "chromium",
+    "keyboard": "skip link activates main; visible focus",
+    "reducedMotion": "passed"
+  },
+  {
+    "browser": "firefox",
+    "concept": "comparison",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "comparison",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "comparison",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "comparison",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "comparison",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "fieldnotes",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "fieldnotes",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "fieldnotes",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "fieldnotes",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "fieldnotes",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "light-table",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "light-table",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "light-table",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "light-table",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "light-table",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "viewfinder",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "viewfinder",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "viewfinder",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "viewfinder",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "viewfinder",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "firefox",
+    "concept": "fieldnotes",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "firefox",
+    "concept": "light-table",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "firefox",
+    "concept": "viewfinder",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "firefox",
+    "keyboard": "skip link activates main; visible focus",
+    "reducedMotion": "passed"
+  },
+  {
+    "browser": "webkit",
+    "concept": "comparison",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "comparison",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "comparison",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "comparison",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "comparison",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "fieldnotes",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "fieldnotes",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "fieldnotes",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "fieldnotes",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "fieldnotes",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "light-table",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "light-table",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "light-table",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "light-table",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "light-table",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "viewfinder",
+    "width": 320,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "viewfinder",
+    "width": 375,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "viewfinder",
+    "width": 768,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "viewfinder",
+    "width": 1024,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "viewfinder",
+    "width": 1440,
+    "overflow": false,
+    "axe": []
+  },
+  {
+    "browser": "webkit",
+    "concept": "fieldnotes",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "webkit",
+    "concept": "light-table",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "webkit",
+    "concept": "viewfinder",
+    "journey": "passed",
+    "stageAccessibility": "6 stages passed"
+  },
+  {
+    "browser": "webkit",
+    "keyboard": "skip link activates main; visible focus",
+    "reducedMotion": "passed"
+  }
+]

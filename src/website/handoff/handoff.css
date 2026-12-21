@@ -1,0 +1,11 @@
+.bf.refined .developer-handoff .handoff-output { min-width: 0; }
+.bf.refined .developer-handoff .handoff-output > label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.bf.refined .developer-handoff .handoff-output select { width: 100%; max-width: 100%; font-size: 13px; }
+.bf.refined .developer-handoff .handoff-preview-label { font-size: 13px; line-height: 1.6; margin: 12px 0; color: var(--muted); }
+.bf.refined .developer-handoff .handoff-output pre { font-size: 13px; line-height: 1.7; }
+.bf.refined .developer-handoff .handoff-checks small { display: block; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.bf.refined .developer-handoff .handoff-checks strong { white-space: nowrap; }
+.bf.refined .developer-handoff .handoff-blocker { border-left: 2px solid var(--primary); padding-left: 12px; }
+.bf.refined .developer-handoff .saved-handoffs { font-size: 13px; line-height: 1.7; margin-top: 20px; }
+.bf.refined .developer-handoff .saved-handoffs summary { cursor: pointer; padding: 12px 0; border-top: 1px solid var(--border); }
+.bf.refined .developer-handoff .saved-handoffs li { overflow-wrap: anywhere; padding: 8px 0; }

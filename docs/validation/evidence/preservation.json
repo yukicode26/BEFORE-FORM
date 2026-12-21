@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-20T11:02:53.194Z",
+  "applicationAndSharedFilesUnchanged": true,
+  "filesCompared": 130,
+  "ledgerByteIdentical": true,
+  "paidRequests": 0,
+  "mode": "mock",
+  "liveUnavailable": true,
+  "requests": 2,
+  "maxRequests": 2,
+  "budgetUsd": 0.1,
+  "reservations": 0
+}

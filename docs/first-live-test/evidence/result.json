@@ -1,0 +1,24 @@
+{
+  "startedAt": "2026-12-17T21:23:09.316Z",
+  "paidWorkflowSubmissions": 1,
+  "outcome": "success",
+  "responseTimeMs": 12388,
+  "httpStatus": 200,
+  "structuredValidation": "passed",
+  "usage": {
+    "model": "claude-haiku-5-5",
+    "inputTokens": 816,
+    "outputTokens": 1605,
+    "estimatedUsd": 0.0008841
+  },
+  "conceptNames": [
+    "Lamplight Greenhouse",
+    "Field Notes Studio",
+    "Night Shift Market"
+  ],
+  "rendering": "Three real returned proposals rendered with palettes, typography, art direction, layout and motion.",
+  "originalProjectPreserved": true,
+  "validResultSavedAsIndependentProject": true,
+  "browserMode": "mock",
+  "finishedAt": "2026-12-17T21:23:23.415Z"
+}

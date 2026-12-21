@@ -1,0 +1,57 @@
+{
+  "startedAt": "2026-12-20T08:32:55.330Z",
+  "model": "claude-haiku-5-5",
+  "budgetUsd": 0.1,
+  "maxInput": 8192,
+  "maxOutput": 4096,
+  "maxEstimatedUsd": 0.0028672,
+  "automaticRetries": 0,
+  "paidWorkflowSubmissions": 1,
+  "outcome": "success",
+  "checks": {
+    "structuredValidation": true,
+    "proposalDidNotOverwriteWorkingDirection": true,
+    "lockedValuesAndSourcesPreserved": true,
+    "unacceptedArtPreserved": true,
+    "reloadPassed": true,
+    "restorationPassed": true,
+    "acceptedVersionRetained": true,
+    "restorationReloadPassed": true
+  },
+  "projectId": "a01e3070-091b-4441-9b25-db1f09186003",
+  "projectName": "AFTER HOURS — Stage 5B Live Review",
+  "baselineVersion": 6,
+  "requestId": "1d5cf1bc-a609-4d55-a1c1-c0297e32f9c6",
+  "responseTimeMs": 9451,
+  "httpStatus": 200,
+  "usage": {
+    "model": "claude-haiku-5-5",
+    "inputTokens": 1135,
+    "outputTokens": 991,
+    "estimatedUsd": 0.000609
+  },
+  "generatedChanges": {
+    "changes": {
+      "artDirection": "Keep original botanical silhouettes, close crops, natural shadows and tactile paper, and push them toward immersion: oversized plant silhouettes bleed off the edges, with shadows cast across paper textures in the existing palette (#173D32, #E4E8D5, #C7D4A1, #F8F5EB). Each plant gets a close-up crop that fills most of the viewport, with a short, warm care note set in Arial beside it. Paper grain stays subtle so text contrast remains accessible. Georgia headings and Arial body text are unchanged.",
+      "layout": "Move to a more experimental asymmetric editorial grid. Plant portraits alternate between full-bleed, offset and overlapping placements, with generous margins kept around all text blocks. Care notes sit in staggered columns that shift on each section so the page reads as a guided journey. On mobile, the grid collapses to a single column with the same asymmetry expressed through image crops and alternating alignment. Opening hours and the evening workshop booking call-to-action remain easy to find in a fixed-position but unobtrusive area, with no checkout.",
+      "motion": "Motion is optional and user-controlled. Visitors can choose to enable slow reveals and playful interactions, such as dragging a leaf to reveal a care tip, or tapping a plant to expand its portrait. Interactions respond only to direct user input, with no parallax and no continuous or looping movement. When reduced motion is requested, every reveal becomes an instant fade or a static state, and each interaction is replaced by a tap-to-reveal control with equivalent content. All interactive elements are fully keyboard operable, with a clearly visible focus ring in #173D32 on light backgrounds and #F8F5EB on dark ones."
+    },
+    "rationale": "The feedback asks for a more experimental, immersive and playful direction while keeping the palette and typography exactly as they are, so those stay untouched. The revised art direction keeps the botanical silhouettes and tactile paper but enlarges them into immersive crops, which suits a plant shop that wants to feel welcoming rather than intimidating for beginners. The asymmetric layout creates variety and a sense of discovery, while large margins and short care notes keep the content readable and the tone calm. Motion is optional and user-driven, with reduced-motion equivalents and keyboard operation so that playful interactions never exclude anyone. This suits a mobile-first, low-budget launch, since the interactions rely on CSS-level behaviour and simple controls rather than heavy assets or new font dependencies."
+  },
+  "acceptedVersion": 7,
+  "restoredVersion": 8,
+  "backendSubmissions": 1,
+  "browserMode": "mock",
+  "serverUsage": {
+    "inputTokens": 1951,
+    "outputTokens": 2596,
+    "remainingUsd": 0.09850690000000001,
+    "reserved": 0,
+    "estimatedUsd": 0.0014930999999999998,
+    "requests": 2,
+    "limitUsd": 0.1,
+    "maxRequests": 2
+  },
+  "liveCleanup": "temporary Live backend stopped",
+  "finishedAt": "2026-12-20T08:33:08.653Z"
+}

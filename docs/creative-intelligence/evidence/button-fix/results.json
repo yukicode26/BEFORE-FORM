@@ -1,0 +1,242 @@
+{
+  "realLedgerUnchanged": true,
+  "results": [
+    {
+      "browser": "chromium",
+      "view": "missing-context",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "missing-context",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "missing-context",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "missing-context",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "missing-context",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-without-credit",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-without-credit",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-without-credit",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-without-credit",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-without-credit",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "journey": "passed",
+      "statusReads": 2,
+      "generationPosts": 0,
+      "lockedValuesPreserved": true,
+      "workingDirectionUnchanged": true,
+      "errors": []
+    },
+    {
+      "browser": "firefox",
+      "view": "missing-context",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "missing-context",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "missing-context",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "missing-context",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "missing-context",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-without-credit",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-without-credit",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-without-credit",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-without-credit",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-without-credit",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "journey": "passed",
+      "statusReads": 2,
+      "generationPosts": 0,
+      "lockedValuesPreserved": true,
+      "workingDirectionUnchanged": true,
+      "errors": []
+    },
+    {
+      "browser": "webkit",
+      "view": "missing-context",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "missing-context",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "missing-context",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "missing-context",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "missing-context",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-without-credit",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-without-credit",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-without-credit",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-without-credit",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-without-credit",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "journey": "passed",
+      "statusReads": 2,
+      "generationPosts": 0,
+      "lockedValuesPreserved": true,
+      "workingDirectionUnchanged": true,
+      "errors": []
+    }
+  ]
+}

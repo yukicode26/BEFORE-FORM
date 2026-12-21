@@ -1,0 +1,20 @@
+{
+  "projectName": "project7",
+  "beforeProjectSha256": "a2e9d26fe428e3b88695ec9e2ef5fb9ccdf4054188cb7e6c05162da0d697a764",
+  "afterProjectSha256": "a2e9d26fe428e3b88695ec9e2ef5fb9ccdf4054188cb7e6c05162da0d697a764",
+  "projectDataUnchanged": true,
+  "historyIds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "acceptedRevision": 5,
+  "acceptedElements": [
+    "layout",
+    "motion"
+  ],
+  "originalScreenshotDisplayedRevision": 5,
+  "missingVersion6Reproduced": false
+}

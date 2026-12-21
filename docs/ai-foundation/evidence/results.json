@@ -1,0 +1,557 @@
+{
+  "preservedFiles": 65,
+  "results": [
+    {
+      "browser": "chromium",
+      "view": "approved-workspace",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "approved-workspace",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "approved-workspace",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "approved-workspace",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "approved-workspace",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "generation-controls",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "generation-controls",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "generation-controls",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "generation-controls",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "generation-controls",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-proposals",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-proposals",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-proposals",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-proposals",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "mock-proposals",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "live-error",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "live-error",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "live-error",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "live-error",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "live-error",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "validated-live-proposals",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "validated-live-proposals",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "validated-live-proposals",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "validated-live-proposals",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "validated-live-proposals",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "journey": "passed",
+      "noAutomaticRequests": true,
+      "mockedLivePosts": 2,
+      "originalPreserved": true,
+      "copyRestored": true,
+      "consoleErrors": []
+    },
+    {
+      "browser": "firefox",
+      "view": "approved-workspace",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "approved-workspace",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "approved-workspace",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "approved-workspace",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "approved-workspace",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "generation-controls",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "generation-controls",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "generation-controls",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "generation-controls",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "generation-controls",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-proposals",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-proposals",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-proposals",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-proposals",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "mock-proposals",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "live-error",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "live-error",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "live-error",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "live-error",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "live-error",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "validated-live-proposals",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "validated-live-proposals",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "validated-live-proposals",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "validated-live-proposals",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "validated-live-proposals",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "journey": "passed",
+      "noAutomaticRequests": true,
+      "mockedLivePosts": 2,
+      "originalPreserved": true,
+      "copyRestored": true,
+      "consoleErrors": []
+    },
+    {
+      "browser": "webkit",
+      "view": "approved-workspace",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "approved-workspace",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "approved-workspace",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "approved-workspace",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "approved-workspace",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "generation-controls",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "generation-controls",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "generation-controls",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "generation-controls",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "generation-controls",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-proposals",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-proposals",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-proposals",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-proposals",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "mock-proposals",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "live-error",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "live-error",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "live-error",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "live-error",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "live-error",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "validated-live-proposals",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "validated-live-proposals",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "validated-live-proposals",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "validated-live-proposals",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "validated-live-proposals",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "journey": "passed",
+      "noAutomaticRequests": true,
+      "mockedLivePosts": 2,
+      "originalPreserved": true,
+      "copyRestored": true,
+      "consoleErrors": []
+    }
+  ]
+}

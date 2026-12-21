@@ -1,0 +1,19 @@
+{
+  "responsiveChecks": 60,
+  "axeChecks": 60,
+  "journeys": 3,
+  "realLedgerUnchanged": true,
+  "tests": 269,
+  "testFiles": 44,
+  "coverage": {
+    "statements": 86.84,
+    "branches": 84.9,
+    "functions": 86.13,
+    "lines": 94.81
+  },
+  "lint": "passed",
+  "types": "passed",
+  "productionBuild": "passed",
+  "storybookBuild": "passed",
+  "finalLint": "passed"
+}

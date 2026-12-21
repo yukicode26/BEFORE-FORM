@@ -1,0 +1,701 @@
+{
+  "format": "before-form-project",
+  "schemaVersion": 2,
+  "exportedAt": "2026-12-20T10:57:57.037Z",
+  "project": {
+    "refinementData": {
+      "schemaVersion": 1,
+      "records": [
+        {
+          "id": "412a24b7-0d33-4d9e-b8d8-dcd72ec898e2",
+          "projectId": "4593d9d7-56bf-4e82-8fba-0ec0da2748e8",
+          "baseRevision": 2,
+          "baseline": {
+            "palette": {
+              "value": [
+                "#173D32",
+                "#E4E8D5",
+                "#C7D4A1",
+                "#F8F5EB"
+              ],
+              "source": "Quiet Growth"
+            },
+            "typography": {
+              "value": {
+                "display": "Georgia",
+                "body": "Arial"
+              },
+              "source": "Quiet Growth"
+            },
+            "artDirection": {
+              "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+              "source": "Quiet Growth"
+            },
+            "layout": {
+              "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+              "source": "Quiet Growth"
+            },
+            "motion": {
+              "value": "Slow reveals on request. No parallax or continuous movement.",
+              "source": "Quiet Growth"
+            }
+          },
+          "request": {
+            "operation": "refine-direction",
+            "requestId": "412a24b7-0d33-4d9e-b8d8-dcd72ec898e2",
+            "model": "claude-haiku-5-5",
+            "brief": {
+              "name": "Project 10 — Experimental Website",
+              "idea": "An experimental website exploring interactive typography and spatial composition. This is an isolated walkthrough assumption; subject, audience and success criteria still need human decisions.",
+              "answers": [
+                "For this test only: curious web designers exploring a small creative experiment. Human audience decision pending.",
+                "For this test only: try one keyboard-accessible interaction and understand its effect. Human goal decision pending.",
+                "For this test only: mobile-first, English output, original assets, existing fonts, no API calls, no autoplay; reduced motion and keyboard equivalents. Human scope and deadline pending."
+              ]
+            },
+            "context": {
+              "palette": [
+                "#173D32",
+                "#E4E8D5",
+                "#C7D4A1",
+                "#F8F5EB"
+              ],
+              "typography": {
+                "display": "Georgia",
+                "body": "Arial"
+              },
+              "artDirection": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+              "layout": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+              "motion": "Slow reveals on request. No parallax or continuous movement."
+            },
+            "locks": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "requested": [
+              "palette",
+              "typography",
+              "artDirection",
+              "layout",
+              "motion"
+            ],
+            "feedback": "Remove the plant-shop theme and suggest an experimental typography interaction. Keep content accessible.",
+            "constraints": "",
+            "outputLanguage": "en",
+            "purpose": "refine"
+          },
+          "startedAt": "2026-12-20T10:57:55.504Z",
+          "finishedAt": "2026-12-20T10:57:56.170Z",
+          "mode": "mock",
+          "status": "success",
+          "result": {
+            "changes": {
+              "palette": [
+                "#173D32",
+                "#F4F1E8",
+                "#BDCC9B",
+                "#D8A56C"
+              ],
+              "typography": {
+                "display": "Arial",
+                "body": "Arial"
+              },
+              "artDirection": "Use warm evening photographs of plants and hands. Simplify backgrounds and keep a calm, human atmosphere.",
+              "layout": "Use a calm single-column rhythm, generous space and alternating full-width imagery with concise explanations.",
+              "motion": "Use short fades on explicit interaction. Switch instantly when reduced motion is requested."
+            },
+            "rationale": "Simplified the selected elements to support the existing direction. This deterministic example does not interpret your feedback."
+          },
+          "usage": null,
+          "message": "Proposal saved separately. Review and accept only the changes you want.",
+          "disposition": "pending",
+          "accepted": [],
+          "appliedRevision": null
+        }
+      ]
+    },
+    "generationData": {
+      "schemaVersion": 1,
+      "originalDirections": [
+        {
+          "id": "0",
+          "name": "Quiet Growth",
+          "rationale": "Make plant care feel like a welcome ritual. Botanical forms and generous space lower the barrier for first-time plant owners.",
+          "decisions": {
+            "palette": {
+              "value": [
+                "#173D32",
+                "#E4E8D5",
+                "#C7D4A1",
+                "#F8F5EB"
+              ],
+              "source": "Quiet Growth"
+            },
+            "typography": {
+              "value": {
+                "display": "Georgia",
+                "body": "Arial"
+              },
+              "source": "Quiet Growth"
+            },
+            "artDirection": {
+              "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+              "source": "Quiet Growth"
+            },
+            "layout": {
+              "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+              "source": "Quiet Growth"
+            },
+            "motion": {
+              "value": "Slow reveals on request. No parallax or continuous movement.",
+              "source": "Quiet Growth"
+            }
+          }
+        },
+        {
+          "id": "1",
+          "name": "Night Garden",
+          "rationale": "Own the late-night opening. Electric blue and oversized type turn a plant shop into a cultural destination for the after-work crowd.",
+          "decisions": {
+            "palette": {
+              "value": [
+                "#182442",
+                "#B7C7F2",
+                "#F5AB76",
+                "#EDF0F8"
+              ],
+              "source": "Night Garden"
+            },
+            "typography": {
+              "value": {
+                "display": "Arial Black",
+                "body": "monospace"
+              },
+              "source": "Night Garden"
+            },
+            "artDirection": {
+              "value": "Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+              "source": "Night Garden"
+            },
+            "layout": {
+              "value": "Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+              "source": "Night Garden"
+            },
+            "motion": {
+              "value": "Crisp page changes and short hover shifts. Static equivalents for reduced motion.",
+              "source": "Night Garden"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "name": "Common Ground",
+          "rationale": "Put the neighbourhood first. Friendly lettering and practical information make workshops feel welcoming rather than exclusive.",
+          "decisions": {
+            "palette": {
+              "value": [
+                "#6B3025",
+                "#EEC7A5",
+                "#F5E55E",
+                "#FFF9EE"
+              ],
+              "source": "Common Ground"
+            },
+            "typography": {
+              "value": {
+                "display": "Trebuchet MS",
+                "body": "Georgia"
+              },
+              "source": "Common Ground"
+            },
+            "artDirection": {
+              "value": "Original graphic sun and leaf studies; warm, informal compositions with room for people.",
+              "source": "Common Ground"
+            },
+            "layout": {
+              "value": "Modular noticeboard. Workshop dates, care tips and local stories share equal space.",
+              "source": "Common Ground"
+            },
+            "motion": {
+              "value": "Small tactile button feedback. No autoplay or decorative looping.",
+              "source": "Common Ground"
+            }
+          }
+        }
+      ],
+      "records": [
+        {
+          "id": "c00b7743-4167-4420-bc2c-b2f9d3c30f67",
+          "projectId": "4593d9d7-56bf-4e82-8fba-0ec0da2748e8",
+          "projectName": "Project 10 — Experimental Website",
+          "brief": {
+            "name": "Project 10 — Experimental Website",
+            "idea": "An experimental website exploring interactive typography and spatial composition. This is an isolated walkthrough assumption; subject, audience and success criteria still need human decisions.",
+            "answers": [
+              "For this test only: curious web designers exploring a small creative experiment. Human audience decision pending.",
+              "For this test only: try one keyboard-accessible interaction and understand its effect. Human goal decision pending.",
+              "For this test only: mobile-first, English output, original assets, existing fonts, no API calls, no autoplay; reduced motion and keyboard equivalents. Human scope and deadline pending."
+            ]
+          },
+          "model": "claude-haiku-5-5",
+          "mode": "mock",
+          "startedAt": "2026-12-20T10:57:54.120Z",
+          "finishedAt": "2026-12-20T10:57:54.788Z",
+          "status": "success",
+          "directions": [
+            {
+              "id": "0",
+              "name": "Quiet Growth",
+              "rationale": "Make plant care feel like a welcome ritual. Botanical forms and generous space lower the barrier for first-time plant owners.",
+              "decisions": {
+                "palette": {
+                  "value": [
+                    "#173D32",
+                    "#E4E8D5",
+                    "#C7D4A1",
+                    "#F8F5EB"
+                  ],
+                  "source": "Quiet Growth"
+                },
+                "typography": {
+                  "value": {
+                    "display": "Georgia",
+                    "body": "Arial"
+                  },
+                  "source": "Quiet Growth"
+                },
+                "artDirection": {
+                  "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                  "source": "Quiet Growth"
+                },
+                "layout": {
+                  "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                  "source": "Quiet Growth"
+                },
+                "motion": {
+                  "value": "Slow reveals on request. No parallax or continuous movement.",
+                  "source": "Quiet Growth"
+                }
+              }
+            },
+            {
+              "id": "1",
+              "name": "Night Garden",
+              "rationale": "Own the late-night opening. Electric blue and oversized type turn a plant shop into a cultural destination for the after-work crowd.",
+              "decisions": {
+                "palette": {
+                  "value": [
+                    "#182442",
+                    "#B7C7F2",
+                    "#F5AB76",
+                    "#EDF0F8"
+                  ],
+                  "source": "Night Garden"
+                },
+                "typography": {
+                  "value": {
+                    "display": "Arial Black",
+                    "body": "monospace"
+                  },
+                  "source": "Night Garden"
+                },
+                "artDirection": {
+                  "value": "Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+                  "source": "Night Garden"
+                },
+                "layout": {
+                  "value": "Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+                  "source": "Night Garden"
+                },
+                "motion": {
+                  "value": "Crisp page changes and short hover shifts. Static equivalents for reduced motion.",
+                  "source": "Night Garden"
+                }
+              }
+            },
+            {
+              "id": "2",
+              "name": "Common Ground",
+              "rationale": "Put the neighbourhood first. Friendly lettering and practical information make workshops feel welcoming rather than exclusive.",
+              "decisions": {
+                "palette": {
+                  "value": [
+                    "#6B3025",
+                    "#EEC7A5",
+                    "#F5E55E",
+                    "#FFF9EE"
+                  ],
+                  "source": "Common Ground"
+                },
+                "typography": {
+                  "value": {
+                    "display": "Trebuchet MS",
+                    "body": "Georgia"
+                  },
+                  "source": "Common Ground"
+                },
+                "artDirection": {
+                  "value": "Original graphic sun and leaf studies; warm, informal compositions with room for people.",
+                  "source": "Common Ground"
+                },
+                "layout": {
+                  "value": "Modular noticeboard. Workshop dates, care tips and local stories share equal space.",
+                  "source": "Common Ground"
+                },
+                "motion": {
+                  "value": "Small tactile button feedback. No autoplay or decorative looping.",
+                  "source": "Common Ground"
+                }
+              }
+            }
+          ],
+          "usage": null,
+          "message": "Three proposals saved independently. Your working direction is unchanged."
+        }
+      ],
+      "applications": []
+    },
+    "schemaVersion": 2,
+    "id": "4593d9d7-56bf-4e82-8fba-0ec0da2748e8",
+    "createdAt": "2026-12-20T10:57:53.001Z",
+    "updatedAt": "2026-12-20T10:57:56.171Z",
+    "session": {
+      "current": {
+        "project": {
+          "name": "Project 10 — Experimental Website",
+          "idea": "An experimental website exploring interactive typography and spatial composition. This is an isolated walkthrough assumption; subject, audience and success criteria still need human decisions.",
+          "answers": [
+            "For this test only: curious web designers exploring a small creative experiment. Human audience decision pending.",
+            "For this test only: try one keyboard-accessible interaction and understand its effect. Human goal decision pending.",
+            "For this test only: mobile-first, English output, original assets, existing fonts, no API calls, no autoplay; reduced motion and keyboard equivalents. Human scope and deadline pending."
+          ]
+        },
+        "decisions": {
+          "palette": {
+            "value": [
+              "#173D32",
+              "#E4E8D5",
+              "#C7D4A1",
+              "#F8F5EB"
+            ],
+            "source": "Quiet Growth"
+          },
+          "typography": {
+            "value": {
+              "display": "Georgia",
+              "body": "Arial"
+            },
+            "source": "Quiet Growth"
+          },
+          "artDirection": {
+            "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+            "source": "Quiet Growth"
+          },
+          "layout": {
+            "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+            "source": "Quiet Growth"
+          },
+          "motion": {
+            "value": "Slow reveals on request. No parallax or continuous movement.",
+            "source": "Quiet Growth"
+          }
+        },
+        "locks": {
+          "palette": false,
+          "typography": false,
+          "artDirection": false,
+          "layout": false,
+          "motion": false
+        },
+        "approvals": {
+          "palette": false,
+          "typography": false,
+          "artDirection": false,
+          "layout": false,
+          "motion": false
+        },
+        "note": ""
+      },
+      "history": [
+        {
+          "id": 1,
+          "kind": "start",
+          "summary": "Created a new project",
+          "changes": [
+            "Add a brief and discovery answers. The starting directions are deterministic examples."
+          ],
+          "at": "2026-12-20T10:57:53.001Z",
+          "snapshot": {
+            "project": {
+              "name": "Project 10 — Experimental Website",
+              "idea": "",
+              "answers": [
+                "",
+                "",
+                ""
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "note": ""
+          }
+        },
+        {
+          "id": 2,
+          "kind": "brief",
+          "summary": "Updated the project brief",
+          "changes": [
+            "Project context changed. All five decisions need a new review."
+          ],
+          "at": "2026-12-20T10:57:53.970Z",
+          "snapshot": {
+            "project": {
+              "name": "Project 10 — Experimental Website",
+              "idea": "An experimental website exploring interactive typography and spatial composition. This is an isolated walkthrough assumption; subject, audience and success criteria still need human decisions.",
+              "answers": [
+                "For this test only: curious web designers exploring a small creative experiment. Human audience decision pending.",
+                "For this test only: try one keyboard-accessible interaction and understand its effect. Human goal decision pending.",
+                "For this test only: mobile-first, English output, original assets, existing fonts, no API calls, no autoplay; reduced motion and keyboard equivalents. Human scope and deadline pending."
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "note": ""
+          }
+        }
+      ],
+      "generation": 0
+    },
+    "editor": {
+      "project": {
+        "name": "Project 10 — Experimental Website",
+        "idea": "An experimental website exploring interactive typography and spatial composition. This is an isolated walkthrough assumption; subject, audience and success criteria still need human decisions.",
+        "answers": [
+          "For this test only: curious web designers exploring a small creative experiment. Human audience decision pending.",
+          "For this test only: try one keyboard-accessible interaction and understand its effect. Human goal decision pending.",
+          "For this test only: mobile-first, English output, original assets, existing fonts, no API calls, no autoplay; reduced motion and keyboard equivalents. Human scope and deadline pending."
+        ]
+      },
+      "note": "",
+      "selections": {
+        "palette": "0",
+        "typography": "0",
+        "artDirection": "0",
+        "layout": "0",
+        "motion": "0"
+      },
+      "left": "0",
+      "right": "1"
+    },
+    "directions": [
+      {
+        "id": "0",
+        "name": "Quiet Growth",
+        "rationale": "Make plant care feel like a welcome ritual. Botanical forms and generous space lower the barrier for first-time plant owners.",
+        "decisions": {
+          "palette": {
+            "value": [
+              "#173D32",
+              "#E4E8D5",
+              "#C7D4A1",
+              "#F8F5EB"
+            ],
+            "source": "Quiet Growth"
+          },
+          "typography": {
+            "value": {
+              "display": "Georgia",
+              "body": "Arial"
+            },
+            "source": "Quiet Growth"
+          },
+          "artDirection": {
+            "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+            "source": "Quiet Growth"
+          },
+          "layout": {
+            "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+            "source": "Quiet Growth"
+          },
+          "motion": {
+            "value": "Slow reveals on request. No parallax or continuous movement.",
+            "source": "Quiet Growth"
+          }
+        }
+      },
+      {
+        "id": "1",
+        "name": "Night Garden",
+        "rationale": "Own the late-night opening. Electric blue and oversized type turn a plant shop into a cultural destination for the after-work crowd.",
+        "decisions": {
+          "palette": {
+            "value": [
+              "#182442",
+              "#B7C7F2",
+              "#F5AB76",
+              "#EDF0F8"
+            ],
+            "source": "Night Garden"
+          },
+          "typography": {
+            "value": {
+              "display": "Arial Black",
+              "body": "monospace"
+            },
+            "source": "Night Garden"
+          },
+          "artDirection": {
+            "value": "Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+            "source": "Night Garden"
+          },
+          "layout": {
+            "value": "Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+            "source": "Night Garden"
+          },
+          "motion": {
+            "value": "Crisp page changes and short hover shifts. Static equivalents for reduced motion.",
+            "source": "Night Garden"
+          }
+        }
+      },
+      {
+        "id": "2",
+        "name": "Common Ground",
+        "rationale": "Put the neighbourhood first. Friendly lettering and practical information make workshops feel welcoming rather than exclusive.",
+        "decisions": {
+          "palette": {
+            "value": [
+              "#6B3025",
+              "#EEC7A5",
+              "#F5E55E",
+              "#FFF9EE"
+            ],
+            "source": "Common Ground"
+          },
+          "typography": {
+            "value": {
+              "display": "Trebuchet MS",
+              "body": "Georgia"
+            },
+            "source": "Common Ground"
+          },
+          "artDirection": {
+            "value": "Original graphic sun and leaf studies; warm, informal compositions with room for people.",
+            "source": "Common Ground"
+          },
+          "layout": {
+            "value": "Modular noticeboard. Workshop dates, care tips and local stories share equal space.",
+            "source": "Common Ground"
+          },
+          "motion": {
+            "value": "Small tactile button feedback. No autoplay or decorative looping.",
+            "source": "Common Ground"
+          }
+        }
+      }
+    ],
+    "discoveryQuestions": [
+      {
+        "id": "discovery-1",
+        "prompt": "Who should feel at home here?"
+      },
+      {
+        "id": "discovery-2",
+        "prompt": "What should visitors do first?"
+      },
+      {
+        "id": "discovery-3",
+        "prompt": "What are the boundaries?"
+      }
+    ],
+    "handoffs": [],
+    "usage": []
+  }
+}

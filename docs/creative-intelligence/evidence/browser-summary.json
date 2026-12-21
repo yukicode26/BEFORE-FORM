@@ -1,0 +1,23 @@
+{
+  "browser": {
+    "responsive": 165,
+    "axe": 110,
+    "skippedAxe": 55,
+    "journeys": 3,
+    "realLedgerUnchanged": true
+  },
+  "existing-generation": {
+    "responsive": 165,
+    "axe": 165,
+    "skippedAxe": 0,
+    "journeys": 3,
+    "realLedgerUnchanged": true
+  },
+  "existing-workflow": {
+    "responsive": 120,
+    "axe": 120,
+    "skippedAxe": 0,
+    "journeys": 3,
+    "realLedgerUnchanged": true
+  }
+}

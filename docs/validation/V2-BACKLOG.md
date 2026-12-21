@@ -1,0 +1,23 @@
+# Proposed V2 backlog — not approved for implementation
+
+Priorities are provisional, based on expert evidence and the Project 10 goal. They are not delivery commitments, votes from users or a redesign brief. P1 = blocks or confuses the core planning task; P2 = improve after human evidence. No safety/data-loss defect was observed that requires an emergency change.
+
+| ID / priority | Problem and proposed outcome | Evidence / confidence | Acceptance criteria for a later approved change | Dependency / next validation |
+| --- | --- | --- | --- | --- |
+| V2-01 · P1 | Separate a genuinely new project from sample content; show that project's identity and next step. | F1 reproduced; human impact untested. | New non-sample project is not presented as AFTER HOURS/plant work; sample demo remains intentionally available; no fabricated approved creative values; existing projects unchanged. | Observe T1/T2 first. Does a blank-first experience resolve confusion without redesigning the whole app? |
+| V2-02 · P1 | Make incremental brief saving and draft-vs-committed status understandable. | F2 reproduced. | Initial idea can be safely retained/versioned without fake discovery answers; missing answers are clear; generation/approval readiness remains enforced; reload/history remain consistent. | Agree how incomplete context is represented; preserve schema compatibility/migration strategy if changed. |
+| V2-03 · P1 | Enable a relevant human-authored direction without paid AI; make Mock's limits unmistakable. | F3/F6 confirmed; desired editing scope needs input. | A person can enter and compare project-specific choices/rationale through a supported UI; validation, locks, explicit acceptance, history and approvals apply; no hidden API request; existing sample remains labelled. | Validate the smallest useful authoring path before adding editors/import formats. Contextual Live generation is a separate paid-test/authorization question, not permission implied by this item. |
+| V2-04 · P1 | Keep the active planning task discoverable beside saved generation content. | F4 measured; user search cost unmeasured. | On 375/1440px the person can reach current task and saved proposals without losing context; keyboard focus/reduced motion preserved; task evidence improves against this MVP baseline. | Watch T3–T7. Test small navigation/disclosure changes only after explicit visual scope approval. |
+| V2-05 · P1 | Keep task navigation stable across refresh and return links. | F5 reproduced. | Brief/Discover/Studio/Remix/History/Handoff preserve intended task on reload/direct open; invalid/stale IDs fail safely; existing review/proposal URLs and origin/data preserved. | Confirm desired back/forward behavior; add route regression cases when implementation is approved. |
+| V2-06 · P2 | Preserve the reason behind an approved mixed direction and unresolved questions in handoff. | Source review / hypothesis, not user demand. | Human rationale and pending questions, if adopted, are versioned and distinct from AI rationale/approval evidence; MD/JSON stay consistent; no fabricated intent. | Have another developer read the real Project 10 handoff without oral explanation before deciding fields. |
+| V2-07 · P2 | Improve backup/origin comprehension if users mistake an empty origin for lost data. | Prior stages documented origin confusion; no new human confirmation in Stage 8. | Person can identify current origin, export full notebook and restore independently; no automatic transfer/reset or cloud scope creep. | T1/T8 comprehension, especially 5174 vs 4174. Keep existing backup controls. |
+
+## Suggested order after human review
+
+First confirm F1/F2/F5 in a real session, and decide how relevant Project 10 choices can enter the app without a paid request. Then agree a small P1 scope around V2-01/02/03/05. Use observed task behavior to scope V2-04; do not use provisional visual acceptance as permission for a broad redesign. V2-06/07 remain research candidates until supported by evidence.
+
+Keep visual taste notes in session records, linked to concrete task consequences where possible. No new colour palette, type system, winning concept, extra dashboard, account system, cloud database, public Live endpoint or unrelated feature is proposed here.
+
+## Maintenance carried forward, not new Stage 8 findings
+
+Two moderate development dependency entries (glob/minimatch), host HTTPS/headers/caching validation, manual screen-reader testing and remote CI remain in [Stage 7 verification](../production/VERIFICATION.md). Track these separately from product UX priorities. No install, deployment or paid request is authorized by this backlog.

@@ -1,0 +1,25 @@
+{
+  "baseline": {
+    "tests": 241,
+    "files": 39,
+    "lint": "passed",
+    "types": "passed"
+  },
+  "final": {
+    "tests": 260,
+    "files": 42,
+    "coverage": {
+      "statements": 85.73,
+      "branches": 83.49,
+      "functions": 85.07,
+      "lines": 94.45
+    },
+    "lint": "passed",
+    "types": "passed",
+    "build": "passed",
+    "storybook": "passed",
+    "finalLint": "passed"
+  },
+  "remoteCI": "not run",
+  "manualScreenReader": "not run"
+}

@@ -1,0 +1,45 @@
+{
+  "operation": "refine-direction",
+  "requestId": "b87ea080-f85d-4ba1-bf3e-72e6e01aac17",
+  "model": "claude-haiku-5-5",
+  "brief": {
+    "name": "AFTER HOURS — Stage 5B Live Review",
+    "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+    "answers": [
+      "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+      "Explore the plants, then find opening hours and book a small evening workshop.",
+      "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+    ]
+  },
+  "context": {
+    "palette": [
+      "#173D32",
+      "#E4E8D5",
+      "#C7D4A1",
+      "#F8F5EB"
+    ],
+    "typography": {
+      "display": "Georgia",
+      "body": "Arial"
+    },
+    "artDirection": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+    "layout": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+    "motion": "Slow reveals on request. No parallax or continuous movement."
+  },
+  "locks": {
+    "palette": true,
+    "typography": true,
+    "artDirection": false,
+    "layout": false,
+    "motion": false
+  },
+  "requested": [
+    "artDirection",
+    "layout",
+    "motion"
+  ],
+  "feedback": "Make the layout more experimental and asymmetric, with immersive botanical imagery and playful, user-controlled interactions. Keep the existing colour palette and typography exactly. Keep motion optional and provide reduced-motion equivalents. Retain the welcoming, readable tone. Write descriptions and rationale in English.",
+  "constraints": "Preserve palette and typography exactly, including their existing source. Keep keyboard navigation, visible focus and reduced-motion alternatives. Do not add font dependencies.",
+  "outputLanguage": "en",
+  "purpose": "refine"
+}

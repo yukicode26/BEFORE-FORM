@@ -1,0 +1,672 @@
+[
+  {
+    "view": "brief",
+    "width": 320,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "brief",
+    "width": 375,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "brief",
+    "width": 768,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "brief",
+    "width": 1024,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "brief",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "discover",
+    "width": 320,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "discover",
+    "width": 375,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "discover",
+    "width": 768,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "discover",
+    "width": 1024,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "discover",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "studio",
+    "width": 320,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "studio",
+    "width": 375,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "studio",
+    "width": 768,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "studio",
+    "width": 1024,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "studio",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "remix",
+    "width": 320,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "remix",
+    "width": 375,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "remix",
+    "width": 768,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "remix",
+    "width": 1024,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "remix",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "history",
+    "width": 320,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "history",
+    "width": 375,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "history",
+    "width": 768,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "history",
+    "width": 1024,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "history",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "handoff",
+    "width": 320,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "handoff",
+    "width": 375,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "handoff",
+    "width": 768,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "handoff",
+    "width": 1024,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "view": "handoff",
+    "width": 1440,
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 375,
+    "before": {
+      "h1": {
+        "font": "Georgia, serif",
+        "size": "36px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row h2": {
+        "font": "Georgia, serif",
+        "size": "24px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".studio-toolbar strong": {
+        "font": "Georgia, serif",
+        "size": "24px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".wordmark": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "17px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workspace-main": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workflow-nav": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-provenance": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions button": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgb(255, 254, 250)",
+        "grid": "none"
+      },
+      ".studio-toolbar p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row>p": {
+        "font": "Georgia",
+        "size": "30px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-meta": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".element-palette code": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-studio": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "343px"
+      },
+      "[data-element=\"artDirection\"]>p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".board-type p": {
+        "font": "Georgia",
+        "size": "28px",
+        "color": "rgb(23, 61, 50)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".page-heading .eyebrow": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions label>span": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      }
+    },
+    "after": {
+      "h1": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "36px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row h2": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "24px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".studio-toolbar strong": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "24px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".wordmark": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "17px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workspace-main": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workflow-nav": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-provenance": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions button": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgb(255, 254, 250)",
+        "grid": "none"
+      },
+      ".studio-toolbar p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row>p": {
+        "font": "Georgia",
+        "size": "30px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-meta": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".element-palette code": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-studio": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "343px"
+      },
+      "[data-element=\"artDirection\"]>p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".board-type p": {
+        "font": "Georgia",
+        "size": "28px",
+        "color": "rgb(23, 61, 50)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".page-heading .eyebrow": {
+        "font": "monospace",
+        "size": "9px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions label>span": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      }
+    }
+  },
+  {
+    "width": 1440,
+    "before": {
+      "h1": {
+        "font": "Georgia, serif",
+        "size": "50.4px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row h2": {
+        "font": "Georgia, serif",
+        "size": "25px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".studio-toolbar strong": {
+        "font": "Georgia, serif",
+        "size": "24px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".wordmark": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "21px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workspace-main": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workflow-nav": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-provenance": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions button": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgb(255, 254, 250)",
+        "grid": "none"
+      },
+      ".studio-toolbar p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row>p": {
+        "font": "Georgia",
+        "size": "30px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-meta": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".element-palette code": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-studio": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "449.875px 635.125px"
+      },
+      "[data-element=\"artDirection\"]>p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".board-type p": {
+        "font": "Georgia",
+        "size": "34px",
+        "color": "rgb(23, 61, 50)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".page-heading .eyebrow": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions label>span": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      }
+    },
+    "after": {
+      "h1": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "50.4px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row h2": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "25px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".studio-toolbar strong": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "24px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".wordmark": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "21px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workspace-main": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".workflow-nav": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-provenance": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions button": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgb(255, 254, 250)",
+        "grid": "none"
+      },
+      ".studio-toolbar p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-row>p": {
+        "font": "Georgia",
+        "size": "30px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-meta": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".element-palette code": {
+        "font": "monospace",
+        "size": "12px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".refined-studio": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "14px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "449.875px 635.125px"
+      },
+      "[data-element=\"artDirection\"]>p": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(83, 100, 92)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".board-type p": {
+        "font": "Georgia",
+        "size": "34px",
+        "color": "rgb(23, 61, 50)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".page-heading .eyebrow": {
+        "font": "monospace",
+        "size": "10px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      },
+      ".decision-actions label>span": {
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "13px",
+        "color": "rgb(38, 58, 51)",
+        "background": "rgba(0, 0, 0, 0)",
+        "grid": "none"
+      }
+    }
+  }
+]

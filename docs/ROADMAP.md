@@ -1,4 +1,32 @@
+> **Current checkout: Project 09 MVP local release commit authorized; push/deploy not authorized.** Stage 7 functionality approved; design/UX provisional. **Stage 8 real-world validation pending**, with workflow and V2 backlog prepared. Release verification passed; credential/content audit complete, Git author-email metadata still requires review before any push. [Release review](release/README.md).
+
+## Project 09 — current approval gates
+
+- Stage 2: human-approved, including final sans-serif workspace typography and small decorative labels.
+- Stage 3: human-approved by the Stage 4A instruction, 17 December 2026.
+- Stage 4A: human-approved by the Stage 4B instruction on 18 December 2026; implementation preserved. [Architecture, setup and first-test procedure](ai-foundation/README.md).
+- Stage 4B: human-approved in the Stage 4C instruction on 18 December 2026; the explicitly approved one-request live test succeeded; authentication, three validated/rendered directions, token usage, cost/time and original preservation verified. Live disabled again. [Result](first-live-test/RESULT.md).
+- Stage 4C: human-approved in the Stage 4D instruction on 18 December 2026; actual Chrome connection failure traced to stopped Vite and fixed; Projects direct comparison, canonical restoration and corrected wordmark navigation verified in the usual browser; automatic proposal persistence/discovery, comparison and explicit locked application, three-model allowlist, generation provenance/history and usage UI implemented and preserved. [Report and checks](live-generation/README.md).
+- Stage 4D: human-approved in the Stage 5 instruction; quality/security audit preserved. HTTP/accounting/token/file-access boundaries hardened; 241 tests and 285 cross-browser viewport scans passed. Two moderate dev-tool dependency entries remain; production audit zero. [Audit and limitations](ai-verification/README.md).
+- Stage 5: selective proposals, English/Japanese feedback, optional Remix coherence, explicit subset acceptance, persisted provenance/history and unchanged budget controls implemented; Mock mode human-approved by the Stage 5B instruction. [Report and verification limits](creative-intelligence/README.md).
+- Stage 5 follow-up: incomplete-context entry corrected; Mock verified without backend/credit, with exactly two locks. 262 tests and targeted 3-engine/5-width checks passed. [Report](creative-intelligence/BUTTON-FIX.md).
+- Stage 5 history follow-up: stale editor/history protection and identifiable accepted refinements; actual project7 preserved at v5. 269 tests and 60 three-engine viewport/axe checks passed. Reported v6 disappearance not reproduced. [Investigation](creative-intelligence/HISTORY-FIX.md).
+- Stage 5B: explicit single-request authorization consumed successfully. Genuine Haiku refinement, exact locks/subset acceptance, persisted v7 and restored v8 verified; result appended to usual Chrome independently. Live disabled, Mock, lifetime slots 2/2 used, USD 0.10 unchanged. [Result](live-refinement/RESULT.md).
+- Stage 5B: human-approved in the Stage 6 instruction on 20 December 2026.
+- Stage 6: approved-direction handoff workflow implemented; 300 tests, coverage/lint/types/both builds and 180 cross-browser responsive/axe scans passed. [Stage 6 report](developer-handoff/README.md). Final human visual/content approval is pending.
+- Stage 6: human-approved in the Stage 7 instruction on 20 December 2026; Markdown and JSON exports reviewed and consistent.
+- Stage 7: default Fieldnotes production entry, Mock-only public artifact, preserved development archives, startup recovery, responsive/accessibility/security verification and safe deployment documentation complete. Functionality now approved; visual/UX acceptance remains provisional under Stage 8. [Report](production/README.md).
+- Stage 7: functionally approved in the Stage 8 instruction on 20 December 2026. Design/UX only provisionally accepted; current MVP remains unchanged pending real-use evidence.
+- Stage 8: Project 10 validation preparation and agent walkthrough complete; human planning session, creative-quality evaluation and final verdict pending. [Workflow, review and proposed V2 backlog](validation/README.md).
+- Next: human Project 10 input/session and backlog review. One local MVP commit is authorized by the release instruction. No redesign/V2 implementation, additional paid request, Live enablement, limit increase, push or deployment is authorized.
+
+
 # Development roadmap
+
+## Current checkout — Project 09: BEFORE FORM
+
+Stage 2, including final typography, was approved by the human creative director on 17 December 2026 and is frozen. Stage 3 — Application Foundation is human-approved: independent project management, versioned local persistence, validated JSON backups, migration/recovery and mock usage preparation. See the [Stage 3 report](application/README.md). All previous prototypes and shared components are preserved. Stages 4A–4C are human-approved; Stage 4D is human-approved and Stage 5 Mock is human-approved; Stage 5B is human-approved. Stage 6 is human-approved including export consistency. Stage 7 is functionally approved with provisional visual/UX acceptance. Stage 8 prepares real-world use for Project 10; human validation remains pending. Treat BEFORE FORM as an MVP and keep its design unchanged. Additional live requests, V2 implementation, commits, pushes and deployment require explicit approval. The starter roadmap below is inherited historical context.
+
 
 This roadmap tracks the order of work. See [PROGRESS.md](PROGRESS.md) for the current handoff and latest verified results.
 

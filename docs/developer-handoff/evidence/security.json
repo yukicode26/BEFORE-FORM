@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-20T09:16:53.302Z",
+  "passed": true,
+  "paidRequests": 0,
+  "ledgerByteIdentical": true,
+  "liveDisabled": true,
+  "mode": "mock",
+  "requestCount": 2,
+  "requestLimit": 2,
+  "budgetUsd": 0.1,
+  "reservations": 0,
+  "environmentIgnored": true,
+  "environmentPermissions": "0600",
+  "secretMatches": 0,
+  "scannedFiles": 499,
+  "changedExistingSourceFiles": [
+    "src/website/application/Application.tsx",
+    "src/website/application/model.ts",
+    "src/website/application/schema.ts",
+    "src/website/application/store.ts",
+    "src/website/fieldnotes-refined/FieldnotesRefined.tsx"
+  ],
+  "sharedComponentsUnchanged": true,
+  "previousTestsUnchanged": true,
+  "previousPrototypeBehaviorPreserved": true
+}

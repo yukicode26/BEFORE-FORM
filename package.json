@@ -11,9 +11,11 @@
     "test:coverage": "vitest run --coverage",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006 --host 127.0.0.1 --exact-port",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "dev:server": "node --env-file-if-exists=.env server/index.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.3.1",
     "react-aria-components": "1.22.1",

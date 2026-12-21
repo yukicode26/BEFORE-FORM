@@ -1,0 +1,23 @@
+[
+  {
+    "browser": "chromium",
+    "persistentProfileRestart": "passed",
+    "locksAndApprovals": "passed",
+    "renameErrorModalViewports": 5,
+    "deleteConfirmation": "passed"
+  },
+  {
+    "browser": "firefox",
+    "persistentProfileRestart": "passed",
+    "locksAndApprovals": "passed",
+    "renameErrorModalViewports": 0,
+    "deleteConfirmation": "covered by main verification; extra full-rule profile scan not repeated"
+  },
+  {
+    "browser": "webkit",
+    "persistentProfileRestart": "passed",
+    "locksAndApprovals": "passed",
+    "renameErrorModalViewports": 0,
+    "deleteConfirmation": "covered by main verification; extra full-rule profile scan not repeated"
+  }
+]

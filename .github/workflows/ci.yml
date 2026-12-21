@@ -37,6 +37,8 @@ jobs:
         run: npm run test:coverage
       - name: Build application
         run: npm run build
+      - name: Check public Mock release artifact
+        run: node docs/production/check-artifact.mjs
       - name: Build Storybook
         run: npm run build-storybook
       - name: Final lint

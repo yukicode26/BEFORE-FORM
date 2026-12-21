@@ -1,0 +1,26 @@
+// Read-only provider preflight: local status GET only; no Anthropic client or POST.
+import { readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
+import { parseRefinementRequest } from '../../src/website/ai/refinementProtocol.ts';
+import { estimateUsd } from '../../src/website/ai/models.ts';
+const ledger=await readFile('.before-form/usage.json');
+const baseline=JSON.parse(await readFile('docs/live-refinement/evidence/ledger-baseline.json','utf8'));
+assert.equal(createHash('sha256').update(ledger).digest('hex'),baseline.sha256);
+const raw=await readFile('docs/live-refinement/request.json','utf8'),request=parseRefinementRequest(JSON.parse(raw));
+assert.equal(request.model,'claude-haiku-5-5');assert.equal(request.outputLanguage,'en');
+assert.deepEqual(request.requested,['artDirection','layout','motion']);
+assert.deepEqual(request.locks,{palette:true,typography:true,artDirection:false,layout:false,motion:false});
+assert.ok(Buffer.byteLength(raw)<24000);
+const response=await fetch('http://127.0.0.1:8787/api/ai/status',{signal:AbortSignal.timeout(5000)});
+assert.equal(response.status,200);const status=await response.json();
+assert.equal(status.mode,'mock');assert.equal(status.ready,false);
+assert.equal(status.usage.requests,1);assert.equal(status.usage.maxRequests,1);assert.equal(status.usage.limitUsd,.1);assert.equal(status.usage.reserved,0);
+const policy=status.models.find(m=>m.id===request.model);assert.ok(policy);assert.equal(policy.maxInput,8192);assert.equal(policy.maxOutput,4096);
+const maximum=estimateUsd(request.model,policy.maxInput,policy.maxOutput);
+assert.equal(maximum,.0028672);assert.equal(policy.maxEstimatedUsd,maximum);
+assert.ok(status.usage.estimatedUsd+maximum<=.1);
+const provider=await readFile('server/provider.ts','utf8');assert.ok(provider.includes('maxRetries: 0'));assert.ok(provider.includes("service_tier: 'standard_only'"));
+assert.deepEqual(await readFile('.before-form/usage.json'),ledger);
+const report={checkedAt:new Date().toISOString(),requestId:request.requestId,requestSha256:createHash('sha256').update(raw).digest('hex'),requestBytes:Buffer.byteLength(raw),model:request.model,requested:request.requested,locked:['palette','typography'],outputLanguage:request.outputLanguage,inputLimit:policy.maxInput,outputLimit:policy.maxOutput,maximumEstimatedUsd:maximum,currentEstimatedUsd:status.usage.estimatedUsd,maximumCumulativeEstimatedUsd:Number((status.usage.estimatedUsd+maximum).toFixed(9)),budgetUsd:.1,currentRequests:status.usage.requests,currentRequestLimit:status.usage.maxRequests,proposedRequestLimitAfterApproval:2,concurrency:1,automaticRetries:0,liveDisabled:true,defaultMode:'mock',approvalRequired:true,blockers:['Live is disabled.','The current lifetime request limit is exhausted (1/1).'],paidRequestsSubmitted:0,providerContacted:false,realLedgerUnchanged:true};
+await writeFile('docs/live-refinement/evidence/preflight.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

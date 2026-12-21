@@ -1,4 +1,36 @@
-# React Design System
+# BEFORE FORM
+
+**Current status:** Project 09 MVP, preparing its authorized local Git commit. Stage 7 functionality approved; visual design and UX provisionally accepted. **Stage 8 real-world validation is pending.** [Stage 8 Project 10 validation workflow and proposed V2 backlog](docs/validation/README.md) are prepared; real human validation is pending.
+
+[MVP release review, verification and privacy caveats](docs/release/README.md) · [Remaining UX issues](docs/validation/FINDINGS.md) · [Proposed V2 backlog](docs/validation/V2-BACKLOG.md). No push or deployment is authorized.
+
+Every design begins somewhere. BEFORE FORM is a creative workspace for exploring directions, refining choices and handing approved decisions to developers. The approved Fieldnotes application is now the default entry.
+
+## Run the application
+
+Use Node.js 24 and npm:
+
+```bash
+npm ci
+npm run dev
+```
+
+Open **http://127.0.0.1:5174/**. Mock Mode is a complete local demo and needs no API key or backend. Existing notebooks remain on the same origin and browser profile. Export **project JSON** to back up the complete notebook; Handoff JSON is a developer contract.
+
+```bash
+npm run build
+npm run preview
+```
+
+Inspect the actual Mock-only production build at **http://127.0.0.1:4174/**. This separate port has separate browser storage. The preview server is local inspection only, not a production host. Public builds cannot use Live AI. No deployment has been performed.
+
+[Stage 7 report, deployment plan and setup](docs/production/README.md) · [Final verification and limitations](docs/production/VERIFICATION.md) · [Roadmap](docs/ROADMAP.md) · [Progress](docs/PROGRESS.md)
+
+Optional server-only AI development and security details are documented in [AI foundation](docs/ai-foundation/README.md). Keep Live disabled: the approved lifetime limit is consumed (2/2), USD 0.10 unchanged. Never place credentials in frontend variables or upload the repository/environment/ledger to a static host. No new paid API request is authorized.
+
+For development archives use `/?concept=comparison`, the explicit concept URLs, `/?concept=fieldnotes-refined`, or `/?library=1`. Production ignores these archive selectors and opens Fieldnotes. All components and Storybook remain in the repository.
+
+# Design system reference
 
 ## Project overview
 
@@ -18,7 +50,7 @@ npm run dev
 
 In a second terminal, run `npm run storybook`. With Storybook running, open a third terminal at the same root and run `codex`; check `/mcp` and `/skills`.
 
-- **New website starter:** follow the [project starter guide](docs/project-starter.md) for GitHub template setup, GitHub Desktop, branding, content boundaries, and verification. The default app is a development showcase, not a client website.
+- **New website starter:** follow the [project starter guide](docs/project-starter.md) for GitHub template setup, GitHub Desktop, branding, content boundaries, and verification. Fieldnotes is the default app; the development showcase remains available at `/?library=1`.
 - **Design system reuse:** see [Reusing the components](#reusing-the-components) to bring the components and tokens into an existing application. This repository is private as an npm package; template use does not require publishing a package.
 
 The starter passed separate-repository verification (Phase 3.4). Phase 4.2 refinements are implemented but await practical validation in the next independent website project. Template copies do not automatically receive later template changes.

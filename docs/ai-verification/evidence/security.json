@@ -1,0 +1,19 @@
+{
+  "scannedFiles": 363,
+  "secretMatches": 0,
+  "environmentIgnored": true,
+  "environmentMode": "0600",
+  "liveDisabled": true,
+  "realLedgerUnchanged": true,
+  "mode": "mock",
+  "usage": {
+    "inputTokens": 816,
+    "outputTokens": 1605,
+    "remainingUsd": 0.0991159,
+    "reserved": 0,
+    "estimatedUsd": 0.0008841,
+    "requests": 1,
+    "limitUsd": 0.1,
+    "maxRequests": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-19T07:07:19.739Z",
+  "requestId": "b87ea080-f85d-4ba1-bf3e-72e6e01aac17",
+  "requestSha256": "e8c98b1901c64019675d1555ebc1ef1290f517bd334b945b134531d54d8287f8",
+  "requestBytes": 1960,
+  "model": "claude-haiku-5-5",
+  "requested": [
+    "artDirection",
+    "layout",
+    "motion"
+  ],
+  "locked": [
+    "palette",
+    "typography"
+  ],
+  "outputLanguage": "en",
+  "inputLimit": 8192,
+  "outputLimit": 4096,
+  "maximumEstimatedUsd": 0.0028672,
+  "currentEstimatedUsd": 0.0008841,
+  "maximumCumulativeEstimatedUsd": 0.0037513,
+  "budgetUsd": 0.1,
+  "currentRequests": 1,
+  "currentRequestLimit": 1,
+  "proposedRequestLimitAfterApproval": 2,
+  "concurrency": 1,
+  "automaticRetries": 0,
+  "liveDisabled": true,
+  "defaultMode": "mock",
+  "approvalRequired": true,
+  "blockers": [
+    "Live is disabled.",
+    "The current lifetime request limit is exhausted (1/1)."
+  ],
+  "paidRequestsSubmitted": 0,
+  "providerContacted": false,
+  "realLedgerUnchanged": true
+}

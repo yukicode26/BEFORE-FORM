@@ -1,0 +1,4 @@
+.bf.refined.boot-state { padding: clamp(24px, 5vw, 64px); }
+.bf.refined.boot-state h1 { max-width: 800px; }
+.bf.refined.boot-state p { max-width: 680px; margin: 20px 0; overflow-wrap: anywhere; }
+.bf.refined.boot-state .actions { display: flex; flex-wrap: wrap; gap: 12px; }

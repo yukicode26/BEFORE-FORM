@@ -33,3 +33,11 @@ storybook-static
 *.sw?
 
 *storybook.log
+
+# Local server usage ledger and process lock
+.before-form/
+
+# Private local verification records (keep locally, never publish)
+docs/**/usual-browser.json
+docs/**/private-http.json
+docs/release/private/

@@ -1,0 +1,455 @@
+{
+  "realLedgerUnchanged": true,
+  "results": [
+    {
+      "browser": "chromium",
+      "view": "studio-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "studio-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "studio-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "studio-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "studio-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "history-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "history-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "history-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "history-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "history-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "reloaded-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "reloaded-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "reloaded-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "reloaded-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "reloaded-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "restored-v7",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "restored-v7",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "restored-v7",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "restored-v7",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "view": "restored-v7",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "journey": "passed",
+      "acceptedVersion": 6,
+      "restoredVersion": 7,
+      "aiRequests": 0,
+      "errors": [],
+      "lockedAndUnacceptedPreserved": true,
+      "reloadPassed": true
+    },
+    {
+      "browser": "firefox",
+      "view": "studio-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "studio-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "studio-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "studio-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "studio-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "history-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "history-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "history-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "history-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "history-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "reloaded-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "reloaded-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "reloaded-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "reloaded-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "reloaded-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "restored-v7",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "restored-v7",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "restored-v7",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "restored-v7",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "view": "restored-v7",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "firefox",
+      "journey": "passed",
+      "acceptedVersion": 6,
+      "restoredVersion": 7,
+      "aiRequests": 0,
+      "errors": [],
+      "lockedAndUnacceptedPreserved": true,
+      "reloadPassed": true
+    },
+    {
+      "browser": "webkit",
+      "view": "studio-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "studio-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "studio-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "studio-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "studio-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "history-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "history-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "history-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "history-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "history-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "reloaded-v6",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "reloaded-v6",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "reloaded-v6",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "reloaded-v6",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "reloaded-v6",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "restored-v7",
+      "width": 320,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "restored-v7",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "restored-v7",
+      "width": 768,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "restored-v7",
+      "width": 1024,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "view": "restored-v7",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "journey": "passed",
+      "acceptedVersion": 6,
+      "restoredVersion": 7,
+      "aiRequests": 0,
+      "errors": [],
+      "lockedAndUnacceptedPreserved": true,
+      "reloadPassed": true
+    }
+  ]
+}

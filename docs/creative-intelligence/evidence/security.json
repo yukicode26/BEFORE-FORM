@@ -1,0 +1,46 @@
+{
+  "frontendServerMarkers": 0,
+  "privatePaths": [
+    {
+      "path": "/.env",
+      "status": 403
+    },
+    {
+      "path": "/.env?raw",
+      "status": 403
+    },
+    {
+      "path": "/.before-form/usage.json",
+      "status": 403
+    },
+    {
+      "path": "/.before-form/usage.json?raw",
+      "status": 403
+    },
+    {
+      "path": "/server/config.ts",
+      "status": 403
+    },
+    {
+      "path": "/server/provider.ts?raw",
+      "status": 403
+    }
+  ],
+  "scannedFiles": 454,
+  "secretMatches": 0,
+  "environmentIgnored": true,
+  "environmentMode": "0600",
+  "liveDisabled": true,
+  "realLedgerUnchanged": true,
+  "mode": "mock",
+  "usage": {
+    "inputTokens": 816,
+    "outputTokens": 1605,
+    "remainingUsd": 0.0991159,
+    "reserved": 0,
+    "estimatedUsd": 0.0008841,
+    "requests": 1,
+    "limitUsd": 0.1,
+    "maxRequests": 1
+  }
+}

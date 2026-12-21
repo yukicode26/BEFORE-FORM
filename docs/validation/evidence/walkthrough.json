@@ -1,0 +1,126 @@
+{
+  "kind": "agent-expert-walkthrough",
+  "humanParticipants": 0,
+  "project": "Project 10 — Experimental Website",
+  "inputStatus": "Provisional test-only assumptions, not human-approved project requirements",
+  "aiRequests": 0,
+  "observations": [
+    {
+      "id": "O1",
+      "fact": "A non-sample empty project opens Studio with Quiet Growth and an AFTER HOURS plant poster, not a blank Project 10 composition.",
+      "source": "new-project-studio screenshots",
+      "initialAnswers": [
+        "",
+        "",
+        ""
+      ],
+      "startingSource": "Quiet Growth"
+    },
+    {
+      "id": "O2",
+      "fact": "Saving the initial brief is blocked until all three discovery answers are complete; editor text is autosaved but not yet committed to creative history.",
+      "draftPreserved": true
+    },
+    {
+      "id": "O3",
+      "fact": "The Experimental Website brief still yields the fixed plant-shop directions. No contextual creative intelligence is evaluated by this Mock run.",
+      "names": [
+        "Quiet Growth",
+        "Night Garden",
+        "Common Ground"
+      ],
+      "workingDirectionUnchanged": true
+    },
+    {
+      "id": "O4",
+      "fact": "Expanded saved-generation content sits before the workflow and pushes the main task heading far down the page.",
+      "measurements": [
+        {
+          "width": 1440,
+          "generationRegionHeight": 1270,
+          "workflowHeadingDocumentY": 1510
+        },
+        {
+          "width": 375,
+          "generationRegionHeight": 2888,
+          "workflowHeadingDocumentY": 3323
+        }
+      ],
+      "measurementType": "CSS pixels at 1000px viewport height; not user task time"
+    },
+    {
+      "id": "O5",
+      "fact": "Free-text feedback is saved but deterministic Mock refinement does not interpret the requested subject change. Proposal stays separate and unaccepted.",
+      "rationale": "Simplified the selected elements to support the existing direction. This deterministic example does not interpret your feedback."
+    },
+    {
+      "id": "O6",
+      "fact": "Navigating to Handoff does not update the URL; a reload returns to Studio instead of that task.",
+      "urlBeforeReload": "http://127.0.0.1:4174/?concept=fieldnotes-app&project=4593d9d7-56bf-4e82-8fba-0ec0da2748e8&view=studio",
+      "restoredTask": "Studio",
+      "projectDataPreserved": true
+    },
+    {
+      "id": "O7",
+      "fact": "Unapproved Project 10 values cannot be exported as an approved handoff. No unsuitable Mock direction was applied or approved.",
+      "humanApprovals": 0
+    },
+    {
+      "id": "O8",
+      "fact": "Full notebook export/import preserves drafts, history, separate proposals and cleared approvals; restoration appends a new project identity.",
+      "sourcePreserved": true,
+      "independentIdentity": true
+    }
+  ],
+  "screens": [
+    {
+      "name": "new-project-studio",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "name": "new-project-studio",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "name": "brief-save-blocked",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "name": "brief-save-blocked",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "name": "project10-mock-results",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "name": "project10-mock-results",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "name": "project10-pending-handoff",
+      "width": 1440,
+      "violations": [],
+      "overflow": false
+    },
+    {
+      "name": "project10-pending-handoff",
+      "width": 375,
+      "violations": [],
+      "overflow": false
+    }
+  ],
+  "realLedgerUnchanged": true
+}

@@ -1,0 +1,944 @@
+{
+  "format": "before-form-project",
+  "schemaVersion": 2,
+  "exportedAt": "2026-12-18T21:03:27.136Z",
+  "project": {
+    "generationData": {
+      "schemaVersion": 1,
+      "originalDirections": [
+        {
+          "id": "0",
+          "name": "Quiet Growth",
+          "rationale": "Make plant care feel like a welcome ritual. Botanical forms and generous space lower the barrier for first-time plant owners.",
+          "decisions": {
+            "palette": {
+              "value": [
+                "#173D32",
+                "#E4E8D5",
+                "#C7D4A1",
+                "#F8F5EB"
+              ],
+              "source": "Quiet Growth"
+            },
+            "typography": {
+              "value": {
+                "display": "Georgia",
+                "body": "Arial"
+              },
+              "source": "Quiet Growth"
+            },
+            "artDirection": {
+              "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+              "source": "Quiet Growth"
+            },
+            "layout": {
+              "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+              "source": "Quiet Growth"
+            },
+            "motion": {
+              "value": "Slow reveals on request. No parallax or continuous movement.",
+              "source": "Quiet Growth"
+            }
+          }
+        },
+        {
+          "id": "1",
+          "name": "Night Garden",
+          "rationale": "Own the late-night opening. Electric blue and oversized type turn a plant shop into a cultural destination for the after-work crowd.",
+          "decisions": {
+            "palette": {
+              "value": [
+                "#182442",
+                "#B7C7F2",
+                "#F5AB76",
+                "#EDF0F8"
+              ],
+              "source": "Night Garden"
+            },
+            "typography": {
+              "value": {
+                "display": "Arial Black",
+                "body": "monospace"
+              },
+              "source": "Night Garden"
+            },
+            "artDirection": {
+              "value": "Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+              "source": "Night Garden"
+            },
+            "layout": {
+              "value": "Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+              "source": "Night Garden"
+            },
+            "motion": {
+              "value": "Crisp page changes and short hover shifts. Static equivalents for reduced motion.",
+              "source": "Night Garden"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "name": "Common Ground",
+          "rationale": "Put the neighbourhood first. Friendly lettering and practical information make workshops feel welcoming rather than exclusive.",
+          "decisions": {
+            "palette": {
+              "value": [
+                "#6B3025",
+                "#EEC7A5",
+                "#F5E55E",
+                "#FFF9EE"
+              ],
+              "source": "Common Ground"
+            },
+            "typography": {
+              "value": {
+                "display": "Trebuchet MS",
+                "body": "Georgia"
+              },
+              "source": "Common Ground"
+            },
+            "artDirection": {
+              "value": "Original graphic sun and leaf studies; warm, informal compositions with room for people.",
+              "source": "Common Ground"
+            },
+            "layout": {
+              "value": "Modular noticeboard. Workshop dates, care tips and local stories share equal space.",
+              "source": "Common Ground"
+            },
+            "motion": {
+              "value": "Small tactile button feedback. No autoplay or decorative looping.",
+              "source": "Common Ground"
+            }
+          }
+        }
+      ],
+      "records": [
+        {
+          "id": "bf38f3fa-a92d-463b-bfab-3e41ce3a705e",
+          "projectId": "ed6c52d5-e642-4b5b-a62f-6642748eef3b",
+          "projectName": "AFTER HOURS — Audit",
+          "brief": {
+            "name": "AFTER HOURS — Audit",
+            "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+            "answers": [
+              "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+              "Explore the plants, then find opening hours and book a small evening workshop.",
+              "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+            ]
+          },
+          "model": "claude-sonnet-5-5",
+          "mode": "mock",
+          "startedAt": "2026-12-18T21:03:23.654Z",
+          "finishedAt": "2026-12-18T21:03:24.317Z",
+          "status": "success",
+          "directions": [
+            {
+              "id": "0",
+              "name": "Quiet Growth",
+              "rationale": "Make plant care feel like a welcome ritual. Botanical forms and generous space lower the barrier for first-time plant owners.",
+              "decisions": {
+                "palette": {
+                  "value": [
+                    "#173D32",
+                    "#E4E8D5",
+                    "#C7D4A1",
+                    "#F8F5EB"
+                  ],
+                  "source": "Quiet Growth"
+                },
+                "typography": {
+                  "value": {
+                    "display": "Georgia",
+                    "body": "Arial"
+                  },
+                  "source": "Quiet Growth"
+                },
+                "artDirection": {
+                  "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                  "source": "Quiet Growth"
+                },
+                "layout": {
+                  "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                  "source": "Quiet Growth"
+                },
+                "motion": {
+                  "value": "Slow reveals on request. No parallax or continuous movement.",
+                  "source": "Quiet Growth"
+                }
+              }
+            },
+            {
+              "id": "1",
+              "name": "Night Garden",
+              "rationale": "Own the late-night opening. Electric blue and oversized type turn a plant shop into a cultural destination for the after-work crowd.",
+              "decisions": {
+                "palette": {
+                  "value": [
+                    "#182442",
+                    "#B7C7F2",
+                    "#F5AB76",
+                    "#EDF0F8"
+                  ],
+                  "source": "Night Garden"
+                },
+                "typography": {
+                  "value": {
+                    "display": "Arial Black",
+                    "body": "monospace"
+                  },
+                  "source": "Night Garden"
+                },
+                "artDirection": {
+                  "value": "Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+                  "source": "Night Garden"
+                },
+                "layout": {
+                  "value": "Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+                  "source": "Night Garden"
+                },
+                "motion": {
+                  "value": "Crisp page changes and short hover shifts. Static equivalents for reduced motion.",
+                  "source": "Night Garden"
+                }
+              }
+            },
+            {
+              "id": "2",
+              "name": "Common Ground",
+              "rationale": "Put the neighbourhood first. Friendly lettering and practical information make workshops feel welcoming rather than exclusive.",
+              "decisions": {
+                "palette": {
+                  "value": [
+                    "#6B3025",
+                    "#EEC7A5",
+                    "#F5E55E",
+                    "#FFF9EE"
+                  ],
+                  "source": "Common Ground"
+                },
+                "typography": {
+                  "value": {
+                    "display": "Trebuchet MS",
+                    "body": "Georgia"
+                  },
+                  "source": "Common Ground"
+                },
+                "artDirection": {
+                  "value": "Original graphic sun and leaf studies; warm, informal compositions with room for people.",
+                  "source": "Common Ground"
+                },
+                "layout": {
+                  "value": "Modular noticeboard. Workshop dates, care tips and local stories share equal space.",
+                  "source": "Common Ground"
+                },
+                "motion": {
+                  "value": "Small tactile button feedback. No autoplay or decorative looping.",
+                  "source": "Common Ground"
+                }
+              }
+            }
+          ],
+          "usage": null,
+          "message": "Three proposals saved independently. Your working direction is unchanged."
+        }
+      ],
+      "applications": [
+        {
+          "generationId": "bf38f3fa-a92d-463b-bfab-3e41ce3a705e",
+          "directionId": "1",
+          "revisionId": 5,
+          "at": "2026-12-18T21:03:25.638Z"
+        }
+      ]
+    },
+    "schemaVersion": 2,
+    "id": "ed6c52d5-e642-4b5b-a62f-6642748eef3b",
+    "createdAt": "2026-12-18T21:03:22.607Z",
+    "updatedAt": "2026-12-18T21:03:27.070Z",
+    "session": {
+      "current": {
+        "project": {
+          "name": "AFTER HOURS — Audit",
+          "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+          "answers": [
+            "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+            "Explore the plants, then find opening hours and book a small evening workshop.",
+            "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+          ]
+        },
+        "decisions": {
+          "palette": {
+            "value": [
+              "#173D32",
+              "#E4E8D5",
+              "#C7D4A1",
+              "#F8F5EB"
+            ],
+            "source": "Quiet Growth"
+          },
+          "typography": {
+            "value": {
+              "display": "Georgia",
+              "body": "Arial"
+            },
+            "source": "Quiet Growth"
+          },
+          "artDirection": {
+            "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+            "source": "Quiet Growth"
+          },
+          "layout": {
+            "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+            "source": "Quiet Growth"
+          },
+          "motion": {
+            "value": "Slow reveals on request. No parallax or continuous movement.",
+            "source": "Quiet Growth"
+          }
+        },
+        "locks": {
+          "palette": true,
+          "typography": false,
+          "artDirection": false,
+          "layout": false,
+          "motion": false
+        },
+        "approvals": {
+          "palette": true,
+          "typography": true,
+          "artDirection": true,
+          "layout": true,
+          "motion": true
+        },
+        "note": ""
+      },
+      "history": [
+        {
+          "id": 1,
+          "kind": "start",
+          "summary": "Created a new project",
+          "changes": [
+            "Add a brief and discovery answers. The starting directions are deterministic examples."
+          ],
+          "at": "2026-12-18T21:03:22.607Z",
+          "snapshot": {
+            "project": {
+              "name": "AFTER HOURS — Audit",
+              "idea": "",
+              "answers": [
+                "",
+                "",
+                ""
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "note": ""
+          }
+        },
+        {
+          "id": 2,
+          "kind": "brief",
+          "summary": "Updated the project brief",
+          "changes": [
+            "Project context changed. All five decisions need a new review."
+          ],
+          "at": "2026-12-18T21:03:23.221Z",
+          "snapshot": {
+            "project": {
+              "name": "AFTER HOURS — Audit",
+              "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+              "answers": [
+                "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+                "Explore the plants, then find opening hours and book a small evening workshop.",
+                "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "note": ""
+          }
+        },
+        {
+          "id": 3,
+          "kind": "lock",
+          "summary": "Locked colour palette",
+          "changes": [
+            "Colour palette will be preserved during regeneration and remix."
+          ],
+          "at": "2026-12-18T21:03:23.521Z",
+          "snapshot": {
+            "project": {
+              "name": "AFTER HOURS — Audit",
+              "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+              "answers": [
+                "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+                "Explore the plants, then find opening hours and book a small evening workshop.",
+                "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": true,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "note": ""
+          }
+        },
+        {
+          "id": 4,
+          "kind": "approval",
+          "summary": "Approved all current decisions",
+          "changes": [
+            "Colour palette approved: #173D32, #E4E8D5, #C7D4A1, #F8F5EB (Quiet Growth).",
+            "Typography approved: Georgia / Arial (Quiet Growth).",
+            "Art direction approved: Original botanical silhouettes; close crops, natural shadows and tactile paper. (Quiet Growth).",
+            "Layout approved: Asymmetric editorial grid. Large plant portraits, short care notes and generous margins. (Quiet Growth).",
+            "Motion approved: Slow reveals on request. No parallax or continuous movement. (Quiet Growth)."
+          ],
+          "at": "2026-12-18T21:03:23.572Z",
+          "snapshot": {
+            "project": {
+              "name": "AFTER HOURS — Audit",
+              "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+              "answers": [
+                "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+                "Explore the plants, then find opening hours and book a small evening workshop.",
+                "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": true,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": true,
+              "typography": true,
+              "artDirection": true,
+              "layout": true,
+              "motion": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "id": 5,
+          "kind": "remix",
+          "summary": "Made a creative remix",
+          "changes": [
+            "Typography: Quiet Growth → Night Garden. Arial Black / monospace",
+            "Art direction: Quiet Growth → Night Garden. Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+            "Layout: Quiet Growth → Night Garden. Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+            "Motion: Quiet Growth → Night Garden. Crisp page changes and short hover shifts. Static equivalents for reduced motion."
+          ],
+          "at": "2026-12-18T21:03:25.638Z",
+          "snapshot": {
+            "project": {
+              "name": "AFTER HOURS — Audit",
+              "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+              "answers": [
+                "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+                "Explore the plants, then find opening hours and book a small evening workshop.",
+                "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Arial Black",
+                  "body": "monospace"
+                },
+                "source": "Night Garden"
+              },
+              "artDirection": {
+                "value": "Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+                "source": "Night Garden"
+              },
+              "layout": {
+                "value": "Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+                "source": "Night Garden"
+              },
+              "motion": {
+                "value": "Crisp page changes and short hover shifts. Static equivalents for reduced motion.",
+                "source": "Night Garden"
+              }
+            },
+            "locks": {
+              "palette": true,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": true,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "note": ""
+          }
+        },
+        {
+          "id": 6,
+          "kind": "restore",
+          "summary": "Restored version 4 as a new draft",
+          "changes": [
+            "Colour palette: #173D32, #E4E8D5, #C7D4A1, #F8F5EB (Quiet Growth); locked.",
+            "Typography: Georgia / Arial (Quiet Growth); open.",
+            "Art direction: Original botanical silhouettes; close crops, natural shadows and tactile paper. (Quiet Growth); open.",
+            "Layout: Asymmetric editorial grid. Large plant portraits, short care notes and generous margins. (Quiet Growth); open.",
+            "Motion: Slow reveals on request. No parallax or continuous movement. (Quiet Growth); open.",
+            "Restored the brief, notes and locks. Review all restored decisions before approval."
+          ],
+          "restoredFrom": 4,
+          "snapshot": {
+            "project": {
+              "name": "AFTER HOURS — Audit",
+              "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+              "answers": [
+                "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+                "Explore the plants, then find opening hours and book a small evening workshop.",
+                "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": true,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": false,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "note": ""
+          },
+          "at": "2026-12-18T21:03:26.273Z"
+        },
+        {
+          "id": 7,
+          "kind": "approval",
+          "summary": "Approved all current decisions",
+          "changes": [
+            "Colour palette approved: #173D32, #E4E8D5, #C7D4A1, #F8F5EB (Quiet Growth).",
+            "Typography approved: Georgia / Arial (Quiet Growth).",
+            "Art direction approved: Original botanical silhouettes; close crops, natural shadows and tactile paper. (Quiet Growth).",
+            "Layout approved: Asymmetric editorial grid. Large plant portraits, short care notes and generous margins. (Quiet Growth).",
+            "Motion approved: Slow reveals on request. No parallax or continuous movement. (Quiet Growth)."
+          ],
+          "snapshot": {
+            "project": {
+              "name": "AFTER HOURS — Audit",
+              "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+              "answers": [
+                "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+                "Explore the plants, then find opening hours and book a small evening workshop.",
+                "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+              ]
+            },
+            "decisions": {
+              "palette": {
+                "value": [
+                  "#173D32",
+                  "#E4E8D5",
+                  "#C7D4A1",
+                  "#F8F5EB"
+                ],
+                "source": "Quiet Growth"
+              },
+              "typography": {
+                "value": {
+                  "display": "Georgia",
+                  "body": "Arial"
+                },
+                "source": "Quiet Growth"
+              },
+              "artDirection": {
+                "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+                "source": "Quiet Growth"
+              },
+              "layout": {
+                "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+                "source": "Quiet Growth"
+              },
+              "motion": {
+                "value": "Slow reveals on request. No parallax or continuous movement.",
+                "source": "Quiet Growth"
+              }
+            },
+            "locks": {
+              "palette": true,
+              "typography": false,
+              "artDirection": false,
+              "layout": false,
+              "motion": false
+            },
+            "approvals": {
+              "palette": true,
+              "typography": true,
+              "artDirection": true,
+              "layout": true,
+              "motion": true
+            },
+            "note": ""
+          },
+          "at": "2026-12-18T21:03:26.757Z"
+        }
+      ],
+      "generation": 0
+    },
+    "editor": {
+      "project": {
+        "name": "AFTER HOURS — Audit",
+        "idea": "A plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.",
+        "answers": [
+          "City renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.",
+          "Explore the plants, then find opening hours and book a small evening workshop.",
+          "A small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion."
+        ]
+      },
+      "note": "",
+      "selections": {
+        "palette": "0",
+        "typography": "0",
+        "artDirection": "0",
+        "layout": "0",
+        "motion": "0"
+      },
+      "left": "0",
+      "right": "1"
+    },
+    "directions": [
+      {
+        "id": "0",
+        "name": "Quiet Growth",
+        "rationale": "Make plant care feel like a welcome ritual. Botanical forms and generous space lower the barrier for first-time plant owners.",
+        "decisions": {
+          "palette": {
+            "value": [
+              "#173D32",
+              "#E4E8D5",
+              "#C7D4A1",
+              "#F8F5EB"
+            ],
+            "source": "Quiet Growth"
+          },
+          "typography": {
+            "value": {
+              "display": "Georgia",
+              "body": "Arial"
+            },
+            "source": "Quiet Growth"
+          },
+          "artDirection": {
+            "value": "Original botanical silhouettes; close crops, natural shadows and tactile paper.",
+            "source": "Quiet Growth"
+          },
+          "layout": {
+            "value": "Asymmetric editorial grid. Large plant portraits, short care notes and generous margins.",
+            "source": "Quiet Growth"
+          },
+          "motion": {
+            "value": "Slow reveals on request. No parallax or continuous movement.",
+            "source": "Quiet Growth"
+          }
+        }
+      },
+      {
+        "id": "1",
+        "name": "Night Garden",
+        "rationale": "Own the late-night opening. Electric blue and oversized type turn a plant shop into a cultural destination for the after-work crowd.",
+        "decisions": {
+          "palette": {
+            "value": [
+              "#182442",
+              "#B7C7F2",
+              "#F5AB76",
+              "#EDF0F8"
+            ],
+            "source": "Night Garden"
+          },
+          "typography": {
+            "value": {
+              "display": "Arial Black",
+              "body": "monospace"
+            },
+            "source": "Night Garden"
+          },
+          "artDirection": {
+            "value": "Original cut-paper leaves against blue fields; sharp framing inspired by evening light.",
+            "source": "Night Garden"
+          },
+          "layout": {
+            "value": "Poster-like full-width sections. Opening hours and workshop bookings stay prominent.",
+            "source": "Night Garden"
+          },
+          "motion": {
+            "value": "Crisp page changes and short hover shifts. Static equivalents for reduced motion.",
+            "source": "Night Garden"
+          }
+        }
+      },
+      {
+        "id": "2",
+        "name": "Common Ground",
+        "rationale": "Put the neighbourhood first. Friendly lettering and practical information make workshops feel welcoming rather than exclusive.",
+        "decisions": {
+          "palette": {
+            "value": [
+              "#6B3025",
+              "#EEC7A5",
+              "#F5E55E",
+              "#FFF9EE"
+            ],
+            "source": "Common Ground"
+          },
+          "typography": {
+            "value": {
+              "display": "Trebuchet MS",
+              "body": "Georgia"
+            },
+            "source": "Common Ground"
+          },
+          "artDirection": {
+            "value": "Original graphic sun and leaf studies; warm, informal compositions with room for people.",
+            "source": "Common Ground"
+          },
+          "layout": {
+            "value": "Modular noticeboard. Workshop dates, care tips and local stories share equal space.",
+            "source": "Common Ground"
+          },
+          "motion": {
+            "value": "Small tactile button feedback. No autoplay or decorative looping.",
+            "source": "Common Ground"
+          }
+        }
+      }
+    ],
+    "discoveryQuestions": [
+      {
+        "id": "discovery-1",
+        "prompt": "Who should feel at home here?"
+      },
+      {
+        "id": "discovery-2",
+        "prompt": "What should visitors do first?"
+      },
+      {
+        "id": "discovery-3",
+        "prompt": "What are the boundaries?"
+      }
+    ],
+    "handoffs": [
+      {
+        "id": "c426a160-7e81-4c03-b366-d7a96cf71fcf",
+        "schemaVersion": 1,
+        "revisionId": 7,
+        "createdAt": "2026-12-18T21:03:27.069Z",
+        "text": "# AFTER HOURS — Audit — Developer handoff\n\nStatus: CURRENT DECISIONS APPROVED IN PROTOTYPE. Human production approval is still required.\nRevision: v7\nAI provider: deterministic local mock. No live AI is connected.\n\n## Project purpose\nA plant shop for people who come alive after work. Open late in Melbourne, with thoughtful plants, small workshops and a place to slow down.\n\n## Audience, goals and constraints\nWho should feel at home here?\nCity renters and curious beginners, aged 25–40. They want plants without the pressure to be experts.\n\nWhat should visitors do first?\nExplore the plants, then find opening hours and book a small evening workshop.\n\nWhat are the boundaries?\nA small launch budget. Mobile first. No checkout yet. Clear plant care advice, accessible contrast and calm motion.\n\n## Approved design decisions\n### Colour palette\n#173D32, #E4E8D5, #C7D4A1, #F8F5EB\nSource: Quiet Growth. Locked: preserve exactly during regeneration.\n\n### Typography\nGeorgia / Arial\nSource: Quiet Growth. Unlocked for future exploration; changes require review.\n\n### Art direction\nOriginal botanical silhouettes; close crops, natural shadows and tactile paper.\nSource: Quiet Growth. Unlocked for future exploration; changes require review.\n\n### Layout\nAsymmetric editorial grid. Large plant portraits, short care notes and generous margins.\nSource: Quiet Growth. Unlocked for future exploration; changes require review.\n\n### Motion\nSlow reveals on request. No parallax or continuous movement.\nSource: Quiet Growth. Unlocked for future exploration; changes require review.\n\n## Design tokens\n{\n  \"spacing\": {\n    \"unit\": \"4px\",\n    \"section\": \"clamp(24px, 5vw, 64px)\",\n    \"gutter\": \"16px on phones; 24px on tablets; 32px on desktop\"\n  },\n  \"accessibility\": {\n    \"focus\": \"2px solid currentColor, offset 4px\",\n    \"minimumTarget\": \"44px\",\n    \"reducedMotion\": \"Remove decorative animation; keep all content and actions available.\"\n  },\n  \"color\": {\n    \"ink\": \"#173D32\",\n    \"surface\": \"#E4E8D5\",\n    \"accent\": \"#C7D4A1\",\n    \"background\": \"#F8F5EB\",\n    \"roleNote\": \"Candidate roles. Measure final text, control and focus contrast before use; do not assume accent is safe for text.\"\n  },\n  \"font\": {\n    \"display\": \"Georgia\",\n    \"body\": \"Arial\"\n  }\n}\nSpacing and accessibility values above are prototype implementation requirements, not AI-selected creative choices.\n\n## Layout requirements\nAsymmetric editorial grid. Large plant portraits, short care notes and generous margins.\nMobile-first. Verify 320, 375, 768, 1024 and 1440px. No document overflow. Keep opening hours, plant care and workshop actions easy to find. Do not add checkout.\n\n## Interaction requirements\nSlow reveals on request. No parallax or continuous movement.\nSemantic HTML, keyboard navigation, visible focus, labelled inputs and announced loading/error/success states. Preserve input on failure. Respect prefers-reduced-motion. Do not autoplay motion.\n\n## Human feedback\nNo additional feedback.\n\n## Approval record\n- v4: Approved all current decisions (2026-12-18T21:03:23.572Z)\n- v7: Approved all current decisions (2026-12-18T21:03:26.757Z)\nOnly the current approved values above are authorised by these prototype decisions. Older approvals are historical; restoration clears current approvals.\n\n## Coding agent instructions\nUse React, TypeScript, Vite, Tailwind CSS v4 and existing design-system primitives through their public entry point. Keep domain logic separate from UI. Preserve shared component APIs, keyboard behaviour and all prior prototypes. Use original or licensed assets and English code comments. Never expose credentials. Do not connect an AI API, install packages, commit, push or deploy without human approval.\nFuture AI integration must use a server-side provider adapter implementing the documented provider contract. Validate responses and enforce locks in application logic after every proposal. Keep secrets on the server.\nRun lint, TypeScript, logic/interaction tests, production and Storybook builds, cross-browser responsive and accessibility checks. Report limitations before requesting production approval.\n"
+      }
+    ],
+    "usage": []
+  }
+}

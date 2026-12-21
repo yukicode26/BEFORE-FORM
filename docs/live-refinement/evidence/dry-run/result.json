@@ -1,0 +1,17 @@
+{
+  "outcome": "passed",
+  "syntheticOnly": true,
+  "providerRequests": 0,
+  "interceptedFixturePosts": 1,
+  "preparedPayloadMatched": true,
+  "lockedPreserved": true,
+  "unacceptedArtPreserved": true,
+  "acceptedVersion": 7,
+  "restoredVersion": 8,
+  "reloadPassed": true,
+  "previousVersionsRetained": true,
+  "browserMode": "mock",
+  "realBackendEnabled": false,
+  "realLedgerUnchanged": true,
+  "errors": []
+}
