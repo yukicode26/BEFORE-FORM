@@ -1,0 +1,12 @@
+{
+  // Static Mock-only demo. No "main", bindings, vars or secrets: there is no Worker code to call an AI provider.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "before-form",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "none"
+  }
+}

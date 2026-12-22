@@ -41,3 +41,7 @@ storybook-static
 docs/**/usual-browser.json
 docs/**/private-http.json
 docs/release/private/
+
+# Wrangler local state
+.wrangler/
+.dev.vars*

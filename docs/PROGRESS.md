@@ -1,3 +1,13 @@
+> **Current checkout: Cloudflare Workers deployment prepared, not committed or deployed.** Next: human approval to commit and push, then deploy. [Settings](production/README.md).
+
+## Stage 9 — Cloudflare Workers preparation, 22 December 2026
+
+- Added `wrangler.jsonc` (static assets only) and ignored `.wrangler/` and `.dev.vars*`. No application source, design, component, dependency or backend change. Start time unrecorded.
+- Fresh: production build, artifact gate, Git content and email audit, lint, and Wrangler 4.176.2 dry run passed. Configured API key absent from `dist`. Wrangler ran from a temporary cache and is not a project dependency.
+- Fresh on Cloudflare's local runtime: security headers present; API, source, environment, ledger and Storybook paths return 404. Chromium, Firefox and WebKit journeys passed with 255 viewport/axe checks and zero AI requests. A separate Chromium check passed blank project, brief, Mock generation, Remix from a generated direction, and reload.
+- Retries: the blank-project script was corrected twice (it skipped the required brief, then chose a layout identical to the draft). Neither was an application defect.
+- Reused, source unchanged: 314 tests, coverage and Storybook build. Not verified: real Cloudflare deployment, HTTPS and live headers, remote CI. Ledger unchanged; no paid request, commit, push or deployment.
+
 > **Current checkout: Stage 8 Remix/Handoff and v6 exports human-approved; scoped local fix commit authorized, push approval pending.** Preserve the reviewed design/data; document remaining V2 issues. Reuse314-test/coverage/lint/types/build baseline only after confirming unchanged source, freshly audit index/history/privacy. No paid request, push or deployment. [Review](validation/FINAL-REVIEW.md).
 
 ## Stage 8 — human validation approval and scoped fix commit

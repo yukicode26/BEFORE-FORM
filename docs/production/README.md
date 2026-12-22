@@ -34,6 +34,23 @@ Optional local AI development still uses `npm run dev:server` on `127.0.0.1:8787
 - Loading/empty/import failure/save/success states explain local storage and recovery. The startup error boundary offers reload and raw data download, never an automatic reset. Underlying storage conflict/quota/corruption handling and human approvals remain intact.
 - Approved typography, colours, layout and shared components are unchanged. No database, auth, external assets, telemetry, service worker, new dependency or new product feature was introduced.
 
+## Cloudflare Workers settings (prepared 22 December 2026, not deployed)
+
+[wrangler.jsonc](../../wrangler.jsonc) uploads only `dist` as static assets. It has no Worker script, bindings, variables or secrets.
+
+| Workers Builds setting | Value |
+| --- | --- |
+| Worker name | `before-form` |
+| Production branch | `main` |
+| Root directory | `/` (repository root) |
+| Build command | `npm run build && node docs/production/check-artifact.mjs` |
+| Deploy command | `npx wrangler@4.176.2 deploy` |
+| Preview builds | Disabled |
+| Build variables and secrets | None. Never add an Anthropic key |
+| Node.js | 24, read from `.nvmrc` |
+
+Dependencies install automatically from the lockfile. Unknown paths, including `/api/*`, return 404. Cloudflare reads `dist/_headers` and does not serve it. After deployment, recheck the headers on the real URL.
+
 ## Safe deployment plan — requires separate human approval
 
 1. Review Stage 7 and choose an HTTPS static host and final stable origin. Review the dependency limitations in [verification](VERIFICATION.md). No host account or deployment was created.
